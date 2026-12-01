@@ -37,14 +37,3 @@ def test_training_manifest_has_15_existing_documents_and_20_gold_queries():
     assert len(manifest) == 15
     assert all((root / item['path']).is_file() for item in manifest)
     assert len(gold) == 20
-
-
-def test_training_manifest_has_15_existing_documents_and_20_gold_queries():
-    import json
-    from pathlib import Path
-    root = Path(__file__).resolve().parents[1]
-    manifest = json.loads((root / 'data/documents/manifest.json').read_text(encoding='utf-8'))
-    gold = json.loads((root / 'data/evaluation/retrieval_gold.json').read_text(encoding='utf-8'))
-    assert len(manifest) == 15
-    assert all((root / item['path']).is_file() for item in manifest)
-    assert len(gold) == 20

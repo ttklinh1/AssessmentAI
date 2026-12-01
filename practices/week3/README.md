@@ -1,4 +1,3 @@
-# AI Engineering Fast-Track V12 – Member Starter Kit
 ## W3 – pgvector semantic retrieval implementation
 
 The W3 retrieval implementation is included in `app/`, `scripts/`, `schema.sql` and `evidence/retrieval_report.md`.

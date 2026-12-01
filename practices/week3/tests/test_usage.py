@@ -1,4 +1,3 @@
-import json
 import pytest
 from app.usage import UsageTracker, calculate_embedding_cost, load_usage_events
 from scripts.generate_usage_report import build_report, render_markdown
@@ -41,3 +40,29 @@ def test_report_aggregates_by_operation():
     assert report['by_operation']['evaluation']['api_requests'] == 20
     assert report['average_cost_per_api_request_usd'] == pytest.approx(0.00005 / 21)
     assert 'Breakdown by operation' in render_markdown(report)
+
+
+def test_budget_blocks_request_before_api_call(tmp_path):
+    from app.usage import BudgetExceededError
+
+    tracker = UsageTracker(tmp_path / 'usage.jsonl', max_budget_usd=0.000001)
+    with pytest.raises(BudgetExceededError):
+        tracker.check_budget(100)  # 100 tokens cost $0.000002 at $0.02/1M
+
+
+def test_budget_allows_request_within_limit(tmp_path):
+    tracker = UsageTracker(tmp_path / 'usage.jsonl', max_budget_usd=1.00)
+    tracker.check_budget(100)
+    assert tracker.get_usage_summary()['remaining_budget_usd'] == 1.0
+
+
+def test_budget_counts_successful_usage_from_existing_jsonl(tmp_path):
+    path = tmp_path / 'usage.jsonl'
+    tracker = UsageTracker(path, max_budget_usd=0.000003)
+    tracker.record_embedding(
+        operation='ingest', model='text-embedding-3-small',
+        input_count=1, prompt_tokens=100,
+    )
+    assert tracker.get_total_usage() == pytest.approx(0.000002)
+    with pytest.raises(Exception, match='cost limit'):
+        tracker.check_budget(100)
