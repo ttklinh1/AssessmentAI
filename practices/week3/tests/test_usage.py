@@ -18,11 +18,11 @@ def test_tracker_writes_usage_without_prompt_text(tmp_path):
     tracker = UsageTracker(path)
     event = tracker.record_embedding(
         operation='evaluation', model='text-embedding-3-small',
-        input_count=1, prompt_tokens=100, request_id='req_test',
+        input_count=1, prompt_tokens=100, total_tokens=100, request_id='req_test',
     )
     events = load_usage_events(path)
     assert len(events) == 1
-    assert events[0]['prompt_tokens'] == 100
+    assert events[0]['total_tokens'] == 100
     assert events[0]['api_requests'] == 1
     assert 'text' not in events[0]
     assert event['estimated_cost_usd'] == pytest.approx(0.000002)
@@ -61,7 +61,7 @@ def test_budget_counts_successful_usage_from_existing_jsonl(tmp_path):
     tracker = UsageTracker(path, max_budget_usd=0.000003)
     tracker.record_embedding(
         operation='ingest', model='text-embedding-3-small',
-        input_count=1, prompt_tokens=100,
+        input_count=1, prompt_tokens=100, total_tokens=100,
     )
     assert tracker.get_total_usage() == pytest.approx(0.000002)
     with pytest.raises(Exception, match='cost limit'):

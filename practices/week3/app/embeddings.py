@@ -55,7 +55,10 @@ class EmbeddingService:
             )
 
         usage = getattr(response, 'usage', None)
+        print(f'OpenAI usage for {operation}: {usage}')
         prompt_tokens = getattr(usage, 'prompt_tokens', None)
+        total_tokens = getattr(usage, 'total_tokens', None)
+
         if prompt_tokens is None:
             # Fail closed: do not return an unmetered paid result.
             raise RuntimeError('OpenAI response did not include usage.prompt_tokens')
@@ -65,6 +68,7 @@ class EmbeddingService:
             model=settings.embedding_model,
             input_count=len(texts),
             prompt_tokens=int(prompt_tokens),
+            total_tokens=int(total_tokens),
             request_id=getattr(response, '_request_id', None),
         )
         return vectors

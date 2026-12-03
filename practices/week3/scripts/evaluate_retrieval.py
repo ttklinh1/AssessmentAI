@@ -34,10 +34,10 @@ def evaluate() -> dict:
             'query_id': case['query_id'], 'project_id': case['project_id'],
             'question': case['question'], 'expected_doc_ids': sorted(expected),
             'retrieved_doc_ids': [row['document_id'] for row in results],
-            'relevant_hits': hit, 'recall_at_5': hit / len(expected) if expected else 1.0,
+            'relevant_hits': hit, 'recall_at_5': hit / len(expected) if expected else 0.0,
             'unauthorized_doc_ids': leakage,
         })
-    recall = retrieved_relevant / relevant_total if relevant_total else 1.0
+    recall = retrieved_relevant / relevant_total if relevant_total else 0.0
     report = {'queries_evaluated': len(cases), 'relevant_doc_count': relevant_total,
               'relevant_hits': retrieved_relevant, 'recall_at_5': recall,
               'recall_target_met': recall >= 0.80, 'unauthorized_results': leakage_count,

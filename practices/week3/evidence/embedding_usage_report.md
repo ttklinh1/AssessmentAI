@@ -1,24 +1,27 @@
 # OpenAI Embedding Usage & Cost Report
 
-- Generated (UTC): 2026-11-30T08:57:07.893682+00:00
-- Model(s): No usage recorded
+- Generated (UTC): 2026-12-03T04:14:27.544437+00:00
+- Model(s): text-embedding-3-small
 - Price: $0.020000 / 1M input tokens
 
 ## Overall summary
 
 | Metric | Value |
 |---|---:|
-| Successful API requests | 0 |
-| Input items (texts) | 0 |
-| Prompt tokens | 0 |
-| Estimated total cost | $0.00000000 |
-| Average cost / API request | $0.00000000 |
-| Average tokens / API request | 0.0 |
+| Successful API requests | 76 |
+| Input items (texts) | 104 |
+| Prompt tokens | 2,948 |
+| Estimated total cost | $0.00005896 |
+| Average cost / API request | $0.00000078 |
+| Average tokens / API request | 38.79 |
 
 ## Breakdown by operation
 
 | Operation | Requests | Text inputs | Tokens | Estimated cost (USD) | Avg. cost/request (USD) |
 |---|---:|---:|---:|---:|---:|
+| evaluation | 50 | 50 | 604 | $0.00001208 | $0.00000024 |
+| ingest | 2 | 30 | 2,276 | $0.00004552 | $0.00002276 |
+| search | 24 | 24 | 68 | $0.00000136 | $0.00000006 |
 
 ## Calculation
 

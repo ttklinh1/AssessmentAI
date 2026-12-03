@@ -17,14 +17,14 @@ class BudgetExceededError(RuntimeError):
     """Raised before an API call when its estimated cost exceeds the budget."""
 
 
-def calculate_embedding_cost(prompt_tokens: int, price_per_1m_tokens: float | None = None) -> float:
+def calculate_embedding_cost(total_tokens: int, price_per_1m_tokens: float | None = None) -> float:
     """Return estimated USD cost for standard (non-Batch) embedding usage."""
-    if prompt_tokens < 0:
-        raise ValueError('prompt_tokens cannot be negative')
+    if total_tokens < 0:
+        raise ValueError('total_tokens cannot be negative')
     rate = settings.embedding_price_per_1m_tokens if price_per_1m_tokens is None else price_per_1m_tokens
     if rate < 0:
         raise ValueError('price_per_1m_tokens cannot be negative')
-    return prompt_tokens / 1_000_000 * rate
+    return total_tokens / 1_000_000 * rate
 
 
 class UsageTracker:
@@ -77,9 +77,9 @@ class UsageTracker:
 
     def record_embedding(
         self, *, operation: str, model: str, input_count: int,
-        prompt_tokens: int, request_id: str | None = None,
+        prompt_tokens: int, total_tokens: int, request_id: str | None = None,
     ) -> dict[str, Any]:
-        cost = calculate_embedding_cost(prompt_tokens)
+        cost = calculate_embedding_cost(total_tokens)
         event = {
             'timestamp': datetime.now(timezone.utc).isoformat(),
             'provider': 'openai',
@@ -89,6 +89,7 @@ class UsageTracker:
             'api_requests': 1,
             'input_count': input_count,
             'prompt_tokens': prompt_tokens,
+            'total_tokens': total_tokens,
             'estimated_cost_usd': round(cost, 12),
             'request_id': request_id,
             'status': 'success',

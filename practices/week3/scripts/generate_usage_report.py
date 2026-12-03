@@ -18,7 +18,7 @@ from app.usage import load_usage_events
 
 def build_report(events: list[dict]) -> dict:
     grouped: dict[str, dict] = defaultdict(lambda: {
-        'api_requests': 0, 'input_count': 0, 'prompt_tokens': 0,
+        'api_requests': 0, 'input_count': 0,'prompt_tokens': 0,
         'estimated_cost_usd': 0.0,
     })
     for event in events:
