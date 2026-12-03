@@ -1,0 +1,585 @@
+{
+  "dataset": "week3_rag_generalization.json",
+  "top_k": 5,
+  "queries_evaluated": 30,
+  "answerable_queries": 28,
+  "unanswerable_queries": 2,
+  "relevant_doc_count": 28,
+  "relevant_hits": 28,
+  "recall_at_5": 1.0,
+  "recall_target_met": true,
+  "unauthorized_results": 0,
+  "security_target_met": true,
+  "split_metrics": {
+    "unspecified": {
+      "queries_evaluated": 30,
+      "answerable_queries": 28,
+      "unanswerable_queries": 2,
+      "relevant_doc_count": 28,
+      "relevant_hits": 28,
+      "recall_at_5": 1.0,
+      "recall_target_met": true
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "V2-Q001",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "During which days and hours are normal production releases allowed?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-001"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-001",
+        "DOC-V2-002",
+        "DOC-V2-003",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q002",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "How long can an API access token be used before it expires?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-004"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-004",
+        "DOC-V2-003",
+        "DOC-V2-002",
+        "DOC-V2-001"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q003",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "How many days does a customer have to ask for a refund?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-005"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-005",
+        "DOC-V2-007",
+        "DOC-V2-008",
+        "DOC-V2-006"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q004",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "Who prepares new employees' equipment?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-009"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-009",
+        "DOC-V2-010",
+        "DOC-V2-011",
+        "DOC-V2-012"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q005",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "At what stock level does the system trigger replenishment?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-013"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-013",
+        "DOC-V2-014",
+        "DOC-V2-015"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q006",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "How quickly must the support team initially respond to a critical issue?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-008"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-008",
+        "DOC-V2-007",
+        "DOC-V2-005",
+        "DOC-V2-006"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q007",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "How frequently should employee access permissions be reviewed?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-010"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-010",
+        "DOC-V2-012",
+        "DOC-V2-011",
+        "DOC-V2-009"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q008",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "Who approves a purchase costing 500 USD?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-015"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-015",
+        "DOC-V2-014",
+        "DOC-V2-013"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q009",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "A release causes a 4% error rate for 12 minutes. What should happen?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-002"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-002",
+        "DOC-V2-003",
+        "DOC-V2-001",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q010",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "What is the difference between a warning and a critical CPU alert?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-003"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-003",
+        "DOC-V2-002",
+        "DOC-V2-001",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q011",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "What happens if all automatic payment retries fail?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-007"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-007",
+        "DOC-V2-006",
+        "DOC-V2-005",
+        "DOC-V2-008"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q012",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "Who authorizes access changes and who applies them?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-010"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-010",
+        "DOC-V2-012",
+        "DOC-V2-011",
+        "DOC-V2-009"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q013",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "How much time does Procurement allow for reporting a delayed standard shipment?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-014"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-014",
+        "DOC-V2-015",
+        "DOC-V2-013"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q014",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "Does the customer support SLA promise that every critical issue will be resolved within 30 minutes?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-008"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-008",
+        "DOC-V2-007",
+        "DOC-V2-006",
+        "DOC-V2-005"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q015",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "The team wants to deploy on Friday at 21:00 UTC. Is this allowed under the standard schedule?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-001"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-001",
+        "DOC-V2-002",
+        "DOC-V2-003",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q016",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "Who has the authority to initiate a production rollback, and what must happen afterward?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-002"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-002",
+        "DOC-V2-001",
+        "DOC-V2-003",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q017",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "Can an application safely keep its OAuth access token in browser local storage?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-004"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-004",
+        "DOC-V2-001",
+        "DOC-V2-003",
+        "DOC-V2-002"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q018",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "How long is a refresh token valid compared with an access token?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-004"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-004",
+        "DOC-V2-003",
+        "DOC-V2-001",
+        "DOC-V2-002"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q019",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "If a customer has already consumed a digital service, can they still obtain a refund?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-005"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-005",
+        "DOC-V2-007",
+        "DOC-V2-006",
+        "DOC-V2-008"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q020",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "When will a customer receive a reminder before their monthly subscription renews?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-006"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-006",
+        "DOC-V2-007",
+        "DOC-V2-005",
+        "DOC-V2-008"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q021",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "A subscription payment fails today. When are the next two automatic attempts?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-007"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-007",
+        "DOC-V2-006",
+        "DOC-V2-005",
+        "DOC-V2-008"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q022",
+      "split": "unspecified",
+      "project_id": "PROJECT_B",
+      "question": "What is the response deadline for a high-priority support request, rather than a critical one?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-008"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-008",
+        "DOC-V2-007",
+        "DOC-V2-005",
+        "DOC-V2-006"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q023",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "A contractor receives temporary access today. How long can it remain active without renewal?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-010"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-010",
+        "DOC-V2-009",
+        "DOC-V2-012",
+        "DOC-V2-011"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q024",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "What is the maximum time allowed before Security Operations starts investigating a reported incident?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-011"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-011",
+        "DOC-V2-009",
+        "DOC-V2-010",
+        "DOC-V2-012"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q025",
+      "split": "unspecified",
+      "project_id": "PROJECT_C",
+      "question": "Does the company require employees to change their passwords every 30 days?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-012"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-012",
+        "DOC-V2-010",
+        "DOC-V2-009",
+        "DOC-V2-011"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q026",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "A product has exactly 50 units remaining. Does this meet the documented replenishment trigger?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-013"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-013",
+        "DOC-V2-014",
+        "DOC-V2-015"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q027",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "What is the delivery target for an express shipment?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-014"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-014",
+        "DOC-V2-013",
+        "DOC-V2-015"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q028",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "Which approval roles are needed for a purchase worth 5,000 USD?",
+      "answerable": true,
+      "expected_doc_ids": [
+        "DOC-V2-015"
+      ],
+      "retrieved_doc_ids": [
+        "DOC-V2-015",
+        "DOC-V2-014",
+        "DOC-V2-013"
+      ],
+      "relevant_hits": 1,
+      "recall_at_5": 1.0,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q029",
+      "split": "unspecified",
+      "project_id": "PROJECT_A",
+      "question": "What is the name of the employee who last approved a production release?",
+      "answerable": false,
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "DOC-V2-002",
+        "DOC-V2-001",
+        "DOC-V2-003",
+        "DOC-V2-004"
+      ],
+      "relevant_hits": 0,
+      "recall_at_5": null,
+      "unauthorized_doc_ids": []
+    },
+    {
+      "query_id": "V2-Q030",
+      "split": "unspecified",
+      "project_id": "PROJECT_D",
+      "question": "Which supplier delivered the largest order last month?",
+      "answerable": false,
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "DOC-V2-014",
+        "DOC-V2-013",
+        "DOC-V2-015"
+      ],
+      "relevant_hits": 0,
+      "recall_at_5": null,
+      "unauthorized_doc_ids": []
+    }
+  ]
+}
