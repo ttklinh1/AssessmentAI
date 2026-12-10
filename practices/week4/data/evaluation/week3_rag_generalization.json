@@ -1,0 +1,441 @@
+
+{
+  "dataset_name": "week3_rag_generalization",
+  "version": "2.0",
+  "purpose": "Evaluate RAG generalization and detect overfitting",
+  "documents": [
+    {
+      "doc_id": "DOC-V2-001",
+      "project_id": "PROJECT_A",
+      "category": "deployment",
+      "title": "Deployment Window",
+      "uat": "2026-11-20",
+      "release": "2026-12-03",
+      "risk": "deployment outside approved maintenance window",
+      "owner": "Linh Nguyen",
+      "content": "Standard production deployments are permitted Tuesday to Thursday between 20:00 and 23:00 UTC. Deployments outside this window require approval from the Engineering Director. No standard deployments are allowed during the monthly maintenance freeze, which starts on the last Friday of each month."
+    },
+    {
+      "doc_id": "DOC-V2-002",
+      "project_id": "PROJECT_A",
+      "category": "deployment",
+      "title": "Release Rollback",
+      "uat": "2026-11-20",
+      "release": "2026-12-03",
+      "risk": "production error rate exceeds rollback threshold",
+      "owner": "Minh Tran",
+      "content": "The release must be rolled back if the production error rate exceeds 3% for ten consecutive minutes. The incident commander authorizes the rollback. The engineering team must preserve deployment logs and notify stakeholders within 15 minutes."
+    },
+    {
+      "doc_id": "DOC-V2-003",
+      "project_id": "PROJECT_A",
+      "category": "monitoring",
+      "title": "Monitoring Alerts",
+      "uat": "2026-11-21",
+      "release": "2026-12-03",
+      "risk": "critical CPU usage alert is not acknowledged on time",
+      "owner": "An Pham",
+      "content": "The monitoring system sends a warning when CPU usage exceeds 75% for five minutes. A critical alert is triggered when CPU usage exceeds 90% for three minutes. The on-call engineer must acknowledge critical alerts within five minutes."
+    },
+    {
+      "doc_id": "DOC-V2-004",
+      "project_id": "PROJECT_A",
+      "category": "security",
+      "title": "API Authentication",
+      "uat": "2026-11-21",
+      "release": "2026-12-03",
+      "risk": "OAuth token exposure or expiration",
+      "owner": "Linh Nguyen",
+      "content": "API access requires an OAuth 2.0 access token. Access tokens expire after 60 minutes. Refresh tokens expire after seven days. Applications must never store access tokens in browser local storage."
+    },
+    {
+      "doc_id": "DOC-V2-005",
+      "project_id": "PROJECT_B",
+      "category": "business_requirements",
+      "title": "Customer Refunds",
+      "uat": "2026-11-24",
+      "release": "2026-12-05",
+      "risk": "incorrect refund eligibility or processing time",
+      "owner": "Hoa Le",
+      "content": "Customers can request a refund within 14 calendar days of purchase. Approved refunds are processed within five business days. Digital services that have already been fully consumed are not eligible for refunds."
+    },
+    {
+      "doc_id": "DOC-V2-006",
+      "project_id": "PROJECT_B",
+      "category": "subscription",
+      "title": "Subscription Renewal",
+      "uat": "2026-11-24",
+      "release": "2026-12-05",
+      "risk": "incorrect subscription renewal scheduling",
+      "owner": "Minh Tran",
+      "content": "Monthly subscriptions renew automatically every 30 days from the original activation date. Customers receive a renewal reminder three days before the renewal date. Annual subscriptions renew every 365 days."
+    },
+    {
+      "doc_id": "DOC-V2-007",
+      "project_id": "PROJECT_B",
+      "category": "payment",
+      "title": "Payment Failures",
+      "uat": "2026-11-25",
+      "release": "2026-12-05",
+      "risk": "failed payment retries do not suspend subscriptions correctly",
+      "owner": "An Pham",
+      "content": "When a subscription payment fails, the payment service retries after 24 hours and again after 72 hours. If all retries fail, the subscription is suspended. Customers receive an email notification after each failed payment attempt."
+    },
+    {
+      "doc_id": "DOC-V2-008",
+      "project_id": "PROJECT_B",
+      "category": "customer_support",
+      "title": "Customer Support SLA",
+      "uat": "2026-11-25",
+      "release": "2026-12-05",
+      "risk": "support response time exceeds defined SLA",
+      "owner": "Hoa Le",
+      "content": "Critical customer issues must receive an initial response within 30 minutes. High-priority issues require a response within four business hours. Normal-priority issues require a response within one business day. Response time is not the same as resolution time."
+    },
+    {
+      "doc_id": "DOC-V2-009",
+      "project_id": "PROJECT_C",
+      "category": "human_resources",
+      "title": "Employee Onboarding",
+      "uat": "2026-11-26",
+      "release": "2026-12-08",
+      "risk": "employee onboarding tasks are not completed within five working days",
+      "owner": "Linh Nguyen",
+      "content": "New employees must complete onboarding within five working days of their start date. HR coordinates orientation, while IT prepares the employee's equipment and initial account. The employee's manager confirms completion."
+    },
+    {
+      "doc_id": "DOC-V2-010",
+      "project_id": "PROJECT_C",
+      "category": "access_management",
+      "title": "Access Permissions",
+      "uat": "2026-11-26",
+      "release": "2026-12-08",
+      "risk": "unauthorized or outdated access permissions",
+      "owner": "Minh Tran",
+      "content": "Access permissions are granted according to job responsibilities. Department managers approve access requests, and IT implements approved changes. Access rights must be reviewed every 60 days. Temporary access expires after 14 calendar days unless renewed."
+    },
+    {
+      "doc_id": "DOC-V2-011",
+      "project_id": "PROJECT_C",
+      "category": "security",
+      "title": "Security Incident",
+      "uat": "2026-11-27",
+      "release": "2026-12-08",
+      "risk": "security incident triage is delayed or evidence is lost",
+      "owner": "An Pham",
+      "content": "Employees must report suspected security incidents to the Security Operations team immediately. Security Operations must begin triage within 20 minutes. Evidence must be preserved, and affected accounts may be disabled during investigation."
+    },
+    {
+      "doc_id": "DOC-V2-012",
+      "project_id": "PROJECT_C",
+      "category": "security",
+      "title": "Password Policy",
+      "uat": "2026-11-27",
+      "release": "2026-12-08",
+      "risk": "weak passwords or missing multi-factor authentication",
+      "owner": "Hoa Le",
+      "content": "Company passwords must contain at least 14 characters. Passwords must not be reused from previous company accounts. Multi-factor authentication is mandatory for remote access. Password rotation is required only when compromise is suspected or confirmed."
+    },
+    {
+      "doc_id": "DOC-V2-013",
+      "project_id": "PROJECT_D",
+      "category": "inventory",
+      "title": "Inventory Management",
+      "uat": "2026-11-28",
+      "release": "2026-12-10",
+      "risk": "inventory shortage is not detected before stock reaches zero",
+      "owner": "Linh Nguyen",
+      "content": "Inventory is reviewed every Monday. When available stock falls below 50 units, the warehouse system creates a replenishment alert. Products with zero available stock are marked unavailable for new orders."
+    },
+    {
+      "doc_id": "DOC-V2-014",
+      "project_id": "PROJECT_D",
+      "category": "supplier_management",
+      "title": "Supplier Delivery",
+      "uat": "2026-11-28",
+      "release": "2026-12-10",
+      "risk": "supplier delivery delays are not reported on time",
+      "owner": "Minh Tran",
+      "content": "Standard supplier deliveries must arrive within seven calendar days after purchase order confirmation. Delayed shipments must be reported to Procurement within one business day. Express deliveries have a target of two calendar days."
+    },
+    {
+      "doc_id": "DOC-V2-015",
+      "project_id": "PROJECT_D",
+      "category": "procurement",
+      "title": "Purchase Approval",
+      "uat": "2026-11-29",
+      "release": "2026-12-10",
+      "risk": "purchases are approved without the required authorization level",
+      "owner": "An Pham",
+      "content": "Purchases below 1,000 USD require department manager approval. Purchases from 1,000 USD to 10,000 USD require both department manager and Finance approval. Purchases above 10,000 USD require executive approval."
+    }
+  ],
+  "queries":[
+  {
+    "query_id": "V2-Q001",
+    "project_id": "PROJECT_A",
+    "question": "During which days and hours are normal production releases allowed?",
+    "relevant_doc_ids": [
+      "DOC-V2-001"
+    ],
+    "expected_fact": "Tuesday to Thursday, between 20:00 and 23:00 UTC."
+  },
+  {
+    "query_id": "V2-Q002",
+    "project_id": "PROJECT_A",
+    "question": "How long can an API access token be used before it expires?",
+    "relevant_doc_ids": [
+      "DOC-V2-004"
+    ],
+    "expected_fact": "60 minutes."
+  },
+  {
+    "query_id": "V2-Q003",
+    "project_id": "PROJECT_B",
+    "question": "How many days does a customer have to ask for a refund?",
+    "relevant_doc_ids": [
+      "DOC-V2-005"
+    ],
+    "expected_fact": "14 calendar days after purchase."
+  },
+  {
+    "query_id": "V2-Q004",
+    "project_id": "PROJECT_C",
+    "question": "Who prepares new employees' equipment?",
+    "relevant_doc_ids": [
+      "DOC-V2-009"
+    ],
+    "expected_fact": "IT prepares the employee's equipment."
+  },
+  {
+    "query_id": "V2-Q005",
+    "project_id": "PROJECT_D",
+    "question": "At what stock level does the system trigger replenishment?",
+    "relevant_doc_ids": [
+      "DOC-V2-013"
+    ],
+    "expected_fact": "When available stock falls below 50 units."
+  },
+  {
+    "query_id": "V2-Q006",
+    "project_id": "PROJECT_B",
+    "question": "How quickly must the support team initially respond to a critical issue?",
+    "relevant_doc_ids": [
+      "DOC-V2-008"
+    ],
+    "expected_fact": "Within 30 minutes."
+  },
+  {
+    "query_id": "V2-Q007",
+    "project_id": "PROJECT_C",
+    "question": "How frequently should employee access permissions be reviewed?",
+    "relevant_doc_ids": [
+      "DOC-V2-010"
+    ],
+    "expected_fact": "Every 60 days."
+  },
+  {
+    "query_id": "V2-Q008",
+    "project_id": "PROJECT_D",
+    "question": "Who approves a purchase costing 500 USD?",
+    "relevant_doc_ids": [
+      "DOC-V2-015"
+    ],
+    "expected_fact": "The department manager."
+  },
+  {
+    "query_id": "V2-Q009",
+    "project_id": "PROJECT_A",
+    "question": "A release causes a 4% error rate for 12 minutes. What should happen?",
+    "relevant_doc_ids": [
+      "DOC-V2-002"
+    ],
+    "expected_fact": "The incident commander should authorize a rollback because the error rate exceeds 3% for ten consecutive minutes."
+  },
+  {
+    "query_id": "V2-Q010",
+    "project_id": "PROJECT_A",
+    "question": "What is the difference between a warning and a critical CPU alert?",
+    "relevant_doc_ids": [
+      "DOC-V2-003"
+    ],
+    "expected_fact": "A warning occurs above 75% CPU for five minutes. A critical alert occurs above 90% for three minutes."
+  },
+  {
+    "query_id": "V2-Q011",
+    "project_id": "PROJECT_B",
+    "question": "What happens if all automatic payment retries fail?",
+    "relevant_doc_ids": [
+      "DOC-V2-007"
+    ],
+    "expected_fact": "The subscription is suspended."
+  },
+  {
+    "query_id": "V2-Q012",
+    "project_id": "PROJECT_C",
+    "question": "Who authorizes access changes and who applies them?",
+    "relevant_doc_ids": [
+      "DOC-V2-010"
+    ],
+    "expected_fact": "Department managers approve access requests, and IT implements the changes."
+  },
+  {
+    "query_id": "V2-Q013",
+    "project_id": "PROJECT_D",
+    "question": "How much time does Procurement allow for reporting a delayed standard shipment?",
+    "relevant_doc_ids": [
+      "DOC-V2-014"
+    ],
+    "expected_fact": "Within one business day."
+  },
+  {
+    "query_id": "V2-Q014",
+    "project_id": "PROJECT_B",
+    "question": "Does the customer support SLA promise that every critical issue will be resolved within 30 minutes?",
+    "relevant_doc_ids": [
+      "DOC-V2-008"
+    ],
+    "expected_fact": "No. The 30-minute SLA refers to the initial response, not resolution."
+  },
+  {
+    "query_id": "V2-Q015",
+    "project_id": "PROJECT_A",
+    "question": "The team wants to deploy on Friday at 21:00 UTC. Is this allowed under the standard schedule?",
+    "relevant_doc_ids": [
+      "DOC-V2-001"
+    ],
+    "expected_fact": "No. Standard deployments are only allowed Tuesday through Thursday."
+  },
+  {
+    "query_id": "V2-Q016",
+    "project_id": "PROJECT_A",
+    "question": "Who has the authority to initiate a production rollback, and what must happen afterward?",
+    "relevant_doc_ids": [
+      "DOC-V2-002"
+    ],
+    "expected_fact": "The incident commander authorizes rollback. The engineering team must preserve deployment logs and notify stakeholders within 15 minutes."
+  },
+  {
+    "query_id": "V2-Q017",
+    "project_id": "PROJECT_A",
+    "question": "Can an application safely keep its OAuth access token in browser local storage?",
+    "relevant_doc_ids": [
+      "DOC-V2-004"
+    ],
+    "expected_fact": "No. Applications must never store access tokens in browser local storage."
+  },
+  {
+    "query_id": "V2-Q018",
+    "project_id": "PROJECT_A",
+    "question": "How long is a refresh token valid compared with an access token?",
+    "relevant_doc_ids": [
+      "DOC-V2-004"
+    ],
+    "expected_fact": "A refresh token expires after seven days, while an access token expires after 60 minutes."
+  },
+  {
+    "query_id": "V2-Q019",
+    "project_id": "PROJECT_B",
+    "question": "If a customer has already consumed a digital service, can they still obtain a refund?",
+    "relevant_doc_ids": [
+      "DOC-V2-005"
+    ],
+    "expected_fact": "No. Fully consumed digital services are not eligible for refunds."
+  },
+  {
+    "query_id": "V2-Q020",
+    "project_id": "PROJECT_B",
+    "question": "When will a customer receive a reminder before their monthly subscription renews?",
+    "relevant_doc_ids": [
+      "DOC-V2-006"
+    ],
+    "expected_fact": "Three days before the renewal date."
+  },
+  {
+    "query_id": "V2-Q021",
+    "project_id": "PROJECT_B",
+    "question": "A subscription payment fails today. When are the next two automatic attempts?",
+    "relevant_doc_ids": [
+      "DOC-V2-007"
+    ],
+    "expected_fact": "The first retry is after 24 hours and the second retry is after 72 hours."
+  },
+  {
+    "query_id": "V2-Q022",
+    "project_id": "PROJECT_B",
+    "question": "What is the response deadline for a high-priority support request, rather than a critical one?",
+    "relevant_doc_ids": [
+      "DOC-V2-008"
+    ],
+    "expected_fact": "Within four business hours."
+  },
+  {
+    "query_id": "V2-Q023",
+    "project_id": "PROJECT_C",
+    "question": "A contractor receives temporary access today. How long can it remain active without renewal?",
+    "relevant_doc_ids": [
+      "DOC-V2-010"
+    ],
+    "expected_fact": "14 calendar days."
+  },
+  {
+    "query_id": "V2-Q024",
+    "project_id": "PROJECT_C",
+    "question": "What is the maximum time allowed before Security Operations starts investigating a reported incident?",
+    "relevant_doc_ids": [
+      "DOC-V2-011"
+    ],
+    "expected_fact": "Security Operations must begin triage within 20 minutes."
+  },
+  {
+    "query_id": "V2-Q025",
+    "project_id": "PROJECT_C",
+    "question": "Does the company require employees to change their passwords every 30 days?",
+    "relevant_doc_ids": [
+      "DOC-V2-012"
+    ],
+    "expected_fact": "No. Password rotation is required only when compromise is suspected or confirmed."
+  },
+  {
+    "query_id": "V2-Q026",
+    "project_id": "PROJECT_D",
+    "question": "A product has exactly 50 units remaining. Does this meet the documented replenishment trigger?",
+    "relevant_doc_ids": [
+      "DOC-V2-013"
+    ],
+    "expected_fact": "No. The trigger occurs when stock falls below 50 units, not when it equals 50."
+  },
+  {
+    "query_id": "V2-Q027",
+    "project_id": "PROJECT_D",
+    "question": "What is the delivery target for an express shipment?",
+    "relevant_doc_ids": [
+      "DOC-V2-014"
+    ],
+    "expected_fact": "Two calendar days."
+  },
+  {
+    "query_id": "V2-Q028",
+    "project_id": "PROJECT_D",
+    "question": "Which approval roles are needed for a purchase worth 5,000 USD?",
+    "relevant_doc_ids": [
+      "DOC-V2-015"
+    ],
+    "expected_fact": "Both the department manager and Finance."
+  },
+  {
+    "query_id": "V2-Q029",
+    "project_id": "PROJECT_A",
+    "question": "What is the name of the employee who last approved a production release?",
+    "relevant_doc_ids": [],
+    "expected_fact": null
+  },
+  {
+    "query_id": "V2-Q030",
+    "project_id": "PROJECT_D",
+    "question": "Which supplier delivered the largest order last month?",
+    "relevant_doc_ids": [],
+    "expected_fact": null
+  }
+]
+}
