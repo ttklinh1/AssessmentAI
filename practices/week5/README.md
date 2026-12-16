@@ -32,6 +32,7 @@ Open terminal 1 at the project root:
 ```powershell
 uvicorn app.mock_jira:app --host 127.0.0.1 --port 8000 --reload
 ```
+
 Check it:
 ```powershell
 Invoke-RestMethod http://127.0.0.1:8000/projects/ALPHA -Headers @{"X-Allowed-Project"="ALPHA"}
@@ -55,7 +56,7 @@ python -m app.evaluate
 ```
 The evaluator uses the `authorized` field in each supplied case to simulate a matching or non-matching project scope. It audits actual tool name and arguments against `expected_tool` and `expected_args`, and checks HTTP 200 for authorized requests and HTTP 403 for unauthorized requests.
 
-**Important:** This evaluation makes live model calls and incurs API usage. Check `evidence/generation_usage.jsonl` and budget before running it. The evaluator stops further calls when known cumulative cost reaches the configured $2 maximum.
+**Important:** This evaluation makes live model calls and incurs API usage. Check `evidence/generation_usage.jsonl` and the budget before running it. The evaluator stops further calls when known cumulative cost reaches the configured $1.00 maximum.
 
 ## Usage/cost tracking
 Log file: `evidence/generation_usage.jsonl`.
@@ -68,16 +69,30 @@ Each model response records:
 
 Failed requests are recorded with status `failed`; token counts and cost are `null` when the provider supplies no usage. No API key or prompt content is logged.
 
+### Generate a usage report (Windows PowerShell)
+Run this command from the project root after making model requests:
+
+```powershell
+python app/usage_report.py
+```
+
+The script reads `evidence/generation_usage.jsonl` and generates the usage report. It does not make additional API calls.
+
+Expected output file: `evidence/generation_usage_report.json` and `evidence/generation_usage_report.md`.
+
+The report summarizes API request usage, token consumption, estimated cost, failed requests, and remaining budget against the $1.00 maximum. Ensure the usage log exists before running the script.
+
 Default configurable GPT-4o-mini rates:
 - uncached input: $0.15 / 1M tokens
 - cached input: $0.075 / 1M tokens
 - output: $0.60 / 1M tokens
 
-Budget thresholds: warning $1.00; maximum $2.00. The maximum is enforced before a new model request based on accumulated known cost. It cannot predict the cost of the next call, so one request may cross the threshold before subsequent calls are blocked.
+**Budget limit: maximum $1.00. No separate warning threshold is configured.** The maximum is enforced before a new model request based on accumulated known cost. It cannot predict the cost of the next call, so one request may cross the limit before subsequent calls are blocked.
 
 ## Evidence
 - `evidence/agent_traces.jsonl`: each tool invocation and its HTTP result.
 - `evidence/generation_usage.jsonl`: OpenAI API usage and errors.
+- `evidence/usage_report.csv`: generated usage and cost report.
 - `evidence/evaluation_results.json`: evaluation metrics and per-scenario results.
 
 ## Security limitation
