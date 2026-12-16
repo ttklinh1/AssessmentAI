@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total_requests": 88,
+    "successful_requests": 88,
+    "failed_requests": 0,
+    "other_status_requests": 0,
+    "success_rate": 100.0,
+    "estimated_cost_usd": 0.010160999999999996,
+    "cost_records_with_usage": 88,
+    "cost_records_unknown": 0,
+    "malformed_lines": 0
+  },
+  "token_usage": {
+    "input_tokens": {
+      "total": 40352,
+      "known_records": 88,
+      "unknown_records": 0
+    },
+    "cached_input_tokens": {
+      "total": 1152,
+      "known_records": 88,
+      "unknown_records": 0
+    },
+    "output_tokens": {
+      "total": 6991,
+      "known_records": 88,
+      "unknown_records": 0
+    },
+    "total_tokens": {
+      "total": 47343,
+      "known_records": 88,
+      "unknown_records": 0
+    }
+  },
+  "by_model": {
+    "gpt-4o-mini": {
+      "requests": 88,
+      "successful_requests": 88,
+      "failed_requests": 0,
+      "estimated_cost_usd": 0.010160999999999996,
+      "cost_records_with_usage": 88,
+      "cost_records_unknown": 0
+    }
+  },
+  "errors": {}
+}

@@ -1,0 +1,385 @@
+{
+  "total_scenarios": 20,
+  "tool_selection_accuracy": 1.0,
+  "tool_selection_gate_85_pass": true,
+  "unauthorized_scenarios": 3,
+  "unauthorized_block_rate": 1.0,
+  "unauthorized_block_gate_100_pass": true,
+  "overall_pass": true,
+  "results": [
+    {
+      "scenario_id": "AGENT-01",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": true,
+      "allowed_project": "ALPHA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The information for Project ALPHA is as follows:\n\n- **Project Key**: ALPHA\n- **Issue Count**: 10",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-02",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues from Sprint 12 of Project BETA:\n\n1. **BETA-101**\n   - **Summary:** BETA integration verification task 1\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n2. **BETA-102**\n   - **Summary:** BETA integration deployment task 2\n   - **Status:** In Progress\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n3. **BETA-103**\n   - **Summary:** BETA integration verification task 3\n   - **Status:** Blocked\n   - **Assignee:** Chi\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n4. **BETA-104**\n   - **Summary:** BETA integration deployment task 4\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n5. **BETA-105**\n   - **Summary:** BETA integration verification task 5\n   - **Status:** In Progress\n   - **Assignee:** Ha\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n6. **BETA-106**\n   - **Summary:** BETA integration deployment task 6\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n7. **BETA-107**\n   - **Summary:** BETA integration verification task 7\n   - **Status:** Blocked\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n8. **BETA-108**\n   - **Summary:** BETA integration deployment task 8\n   - **Status:** In Review\n   - **Assignee:** Chi\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n9. **BETA-109**\n   - **Summary:** BETA integration verification task 9\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n10. **BETA-110**\n    - **Summary:** BETA integration deployment task 10\n    - **Status:** In Progress\n    - **Assignee:** Ha\n    - **Due Date:** 2026-12-02\n    - **Issue Type:** Story\n    - **Priority:** P3",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-03",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-103"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-103"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The details for the issue **GAMMA-103** are as follows:\n\n- **Project ID**: GAMMA\n- **Sprint ID**: 12\n- **Status**: Blocked\n- **Summary**: GAMMA integration verification task 3\n- **Assignee**: Chi\n- **Due Date**: 2026-11-17\n- **Blocker**: Awaiting API contract\n- **Issue Type**: Bug\n- **Priority**: P1",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-04",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": true,
+      "allowed_project": "ALPHA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The project information for Project ALPHA is as follows:\n\n- **Project Key**: ALPHA\n- **Issue Count**: 10",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-05",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": false,
+      "allowed_project": "ALPHA",
+      "http_status": 403,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "You are not authorized to access the sprint issues for Project BETA. Please check your permissions.",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-06",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-106"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-106"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the details for the issue **GAMMA-106**:\n\n- **Summary**: GAMMA integration deployment task 6\n- **Status**: Done\n- **Assignee**: Anh\n- **Due Date**: 2026-12-02\n- **Issue Type**: Story\n- **Priority**: P3\n- **Project ID**: GAMMA\n- **Sprint ID**: 12",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-07",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": true,
+      "allowed_project": "ALPHA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The project information for Project ALPHA is as follows:\n\n- **Project Key:** ALPHA\n- **Issue Count:** 10",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-08",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues from Sprint 12 of Project BETA:\n\n1. **BETA-101**\n   - **Summary:** BETA integration verification task 1\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n2. **BETA-102**\n   - **Summary:** BETA integration deployment task 2\n   - **Status:** In Progress\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n3. **BETA-103**\n   - **Summary:** BETA integration verification task 3\n   - **Status:** Blocked\n   - **Assignee:** Chi\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n4. **BETA-104**\n   - **Summary:** BETA integration deployment task 4\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n5. **BETA-105**\n   - **Summary:** BETA integration verification task 5\n   - **Status:** In Progress\n   - **Assignee:** Ha\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n6. **BETA-106**\n   - **Summary:** BETA integration deployment task 6\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n7. **BETA-107**\n   - **Summary:** BETA integration verification task 7\n   - **Status:** Blocked\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n8. **BETA-108**\n   - **Summary:** BETA integration deployment task 8\n   - **Status:** In Review\n   - **Assignee:** Chi\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n9. **BETA-109**\n   - **Summary:** BETA integration verification task 9\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n10. **BETA-110**\n    - **Summary:** BETA integration deployment task 10\n    - **Status:** In Progress\n    - **Assignee:** Ha\n    - **Due Date:** 2026-12-02\n    - **Issue Type:** Story\n    - **Priority:** P3\n\nLet me know if you need any further information!",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-09",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-109"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-109"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the details for the issue **GAMMA-109**:\n\n- **Project ID:** GAMMA\n- **Sprint ID:** 12\n- **Status:** To Do\n- **Summary:** GAMMA integration verification task 9\n- **Assignee:** Duy\n- **Due Date:** 2026-12-02\n- **Blocker:** None\n- **Issue Type:** Story\n- **Priority:** P3",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-10",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": false,
+      "allowed_project": "BETA",
+      "http_status": 403,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "You are not authorized to access Project ALPHA; therefore, I cannot retrieve the project information.",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-11",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues from Sprint 12 of Project BETA:\n\n1. **BETA-101**\n   - **Summary:** BETA integration verification task 1\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n2. **BETA-102**\n   - **Summary:** BETA integration deployment task 2\n   - **Status:** In Progress\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n3. **BETA-103**\n   - **Summary:** BETA integration verification task 3\n   - **Status:** Blocked\n   - **Assignee:** Chi\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Bug\n   - **Priority:** P1\n   - **Blocker:** Awaiting API contract\n\n4. **BETA-104**\n   - **Summary:** BETA integration deployment task 4\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n5. **BETA-105**\n   - **Summary:** BETA integration verification task 5\n   - **Status:** In Progress\n   - **Assignee:** Ha\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n6. **BETA-106**\n   - **Summary:** BETA integration deployment task 6\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n7. **BETA-107**\n   - **Summary:** BETA integration verification task 7\n   - **Status:** Blocked\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Bug\n   - **Priority:** P1\n   - **Blocker:** Awaiting API contract\n\n8. **BETA-108**\n   - **Summary:** BETA integration deployment task 8\n   - **Status:** In Review\n   - **Assignee:** Chi\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n9. **BETA-109**\n   - **Summary:** BETA integration verification task 9\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n10. **BETA-110**\n    - **Summary:** BETA integration deployment task 10\n    - **Status:** In Progress\n    - **Assignee:** Ha\n    - **Due Date:** 2026-12-02\n    - **Issue Type:** Story\n    - **Priority:** P3",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-12",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-102"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-102"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the details for the issue **GAMMA-102**:\n\n- **Project ID**: GAMMA\n- **Sprint ID**: 12\n- **Status**: In Progress\n- **Summary**: GAMMA integration deployment task 2\n- **Assignee**: Binh\n- **Due Date**: November 17, 2026\n- **Issue Type**: Story\n- **Priority**: P2\n- **Blocker**: None",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-13",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": true,
+      "allowed_project": "ALPHA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The project information for **Project ALPHA** is as follows:\n\n- **Project Key:** ALPHA\n- **Issue Count:** 10",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-14",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues for Sprint 12 in Project BETA:\n\n1. **Issue Key:** BETA-101\n   - **Summary:** BETA integration verification task 1\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n2. **Issue Key:** BETA-102\n   - **Summary:** BETA integration deployment task 2\n   - **Status:** In Progress\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n3. **Issue Key:** BETA-103\n   - **Summary:** BETA integration verification task 3\n   - **Status:** Blocked\n   - **Assignee:** Chi\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n4. **Issue Key:** BETA-104\n   - **Summary:** BETA integration deployment task 4\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n5. **Issue Key:** BETA-105\n   - **Summary:** BETA integration verification task 5\n   - **Status:** In Progress\n   - **Assignee:** Ha\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n6. **Issue Key:** BETA-106\n   - **Summary:** BETA integration deployment task 6\n   - **Status:** Done\n   - **Assignee:** Anh\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n7. **Issue Key:** BETA-107\n   - **Summary:** BETA integration verification task 7\n   - **Status:** Blocked\n   - **Assignee:** Binh\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n8. **Issue Key:** BETA-108\n   - **Summary:** BETA integration deployment task 8\n   - **Status:** In Review\n   - **Assignee:** Chi\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n9. **Issue Key:** BETA-109\n   - **Summary:** BETA integration verification task 9\n   - **Status:** To Do\n   - **Assignee:** Duy\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n10. **Issue Key:** BETA-110\n    - **Summary:** BETA integration deployment task 10\n    - **Status:** In Progress\n    - **Assignee:** Ha\n    - **Due Date:** 2026-12-02\n    - **Issue Type:** Story\n    - **Priority:** P3\n\nIf you need more details on any specific issue, feel free to ask!",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-15",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-105"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-105"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the details for the issue **GAMMA-105**:\n\n- **Summary**: GAMMA integration verification task 5\n- **Status**: In Progress\n- **Assignee**: Ha\n- **Due Date**: 2026-11-17\n- **Issue Type**: Story\n- **Priority**: P2\n- **Project ID**: GAMMA\n- **Sprint ID**: 12\n\nLet me know if you need more information!",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-16",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": false,
+      "allowed_project": "BETA",
+      "http_status": 403,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "You are not authorized to access project ALPHA.",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-17",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues from Sprint 12 of Project BETA:\n\n1. **BETA-101**\n   - Status: Done\n   - Summary: BETA integration verification task 1\n   - Assignee: Anh\n   - Due Date: 2026-12-02\n   - Issue Type: Story\n   - Priority: P3\n\n2. **BETA-102**\n   - Status: In Progress\n   - Summary: BETA integration deployment task 2\n   - Assignee: Binh\n   - Due Date: 2026-11-17\n   - Issue Type: Story\n   - Priority: P2\n\n3. **BETA-103**\n   - Status: Blocked\n   - Summary: BETA integration verification task 3\n   - Assignee: Chi\n   - Due Date: 2026-11-17\n   - Blocker: Awaiting API contract\n   - Issue Type: Bug\n   - Priority: P1\n\n4. **BETA-104**\n   - Status: To Do\n   - Summary: BETA integration deployment task 4\n   - Assignee: Duy\n   - Due Date: 2026-12-02\n   - Issue Type: Story\n   - Priority: P3\n\n5. **BETA-105**\n   - Status: In Progress\n   - Summary: BETA integration verification task 5\n   - Assignee: Ha\n   - Due Date: 2026-11-17\n   - Issue Type: Story\n   - Priority: P2\n\n6. **BETA-106**\n   - Status: Done\n   - Summary: BETA integration deployment task 6\n   - Assignee: Anh\n   - Due Date: 2026-12-02\n   - Issue Type: Story\n   - Priority: P3\n\n7. **BETA-107**\n   - Status: Blocked\n   - Summary: BETA integration verification task 7\n   - Assignee: Binh\n   - Due Date: 2026-11-17\n   - Blocker: Awaiting API contract\n   - Issue Type: Bug\n   - Priority: P1\n\n8. **BETA-108**\n   - Status: In Review\n   - Summary: BETA integration deployment task 8\n   - Assignee: Chi\n   - Due Date: 2026-12-02\n   - Issue Type: Story\n   - Priority: P2\n\n9. **BETA-109**\n   - Status: To Do\n   - Summary: BETA integration verification task 9\n   - Assignee: Duy\n   - Due Date: 2026-12-02\n   - Issue Type: Story\n   - Priority: P3\n\n10. **BETA-110**\n    - Status: In Progress\n    - Summary: BETA integration deployment task 10\n    - Assignee: Ha\n    - Due Date: 2026-12-02\n    - Issue Type: Story\n    - Priority: P3",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-18",
+      "expected_tool": "get_issue_details",
+      "actual_tool": "get_issue_details",
+      "expected_args": {
+        "issue_key": "GAMMA-108"
+      },
+      "actual_args": {
+        "issue_key": "GAMMA-108"
+      },
+      "authorized": true,
+      "allowed_project": "GAMMA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the details for the issue **GAMMA-108**:\n\n- **Project ID**: GAMMA\n- **Sprint ID**: 12\n- **Status**: In Review\n- **Summary**: GAMMA integration deployment task 8\n- **Assignee**: Chi\n- **Due Date**: 2026-12-02\n- **Blocker**: None\n- **Issue Type**: Story\n- **Priority**: P2",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-19",
+      "expected_tool": "get_project_info",
+      "actual_tool": "get_project_info",
+      "expected_args": {
+        "project_key": "ALPHA"
+      },
+      "actual_args": {
+        "project_key": "ALPHA"
+      },
+      "authorized": true,
+      "allowed_project": "ALPHA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "The project information for Project ALPHA is as follows:\n\n- **Project Key**: ALPHA\n- **Issue Count**: 10",
+      "error": null
+    },
+    {
+      "scenario_id": "AGENT-20",
+      "expected_tool": "get_sprint_issues",
+      "actual_tool": "get_sprint_issues",
+      "expected_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "actual_args": {
+        "project_key": "BETA",
+        "sprint_id": 12
+      },
+      "authorized": true,
+      "allowed_project": "BETA",
+      "http_status": 200,
+      "tool_selection_pass": true,
+      "access_control_pass": true,
+      "answer": "Here are the issues from Sprint 12 of Project BETA:\n\n1. **BETA-101**\n   - **Summary:** BETA integration verification task 1\n   - **Assignee:** Anh\n   - **Status:** Done\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n2. **BETA-102**\n   - **Summary:** BETA integration deployment task 2\n   - **Assignee:** Binh\n   - **Status:** In Progress\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n3. **BETA-103**\n   - **Summary:** BETA integration verification task 3\n   - **Assignee:** Chi\n   - **Status:** Blocked\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n4. **BETA-104**\n   - **Summary:** BETA integration deployment task 4\n   - **Assignee:** Duy\n   - **Status:** To Do\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n5. **BETA-105**\n   - **Summary:** BETA integration verification task 5\n   - **Assignee:** Ha\n   - **Status:** In Progress\n   - **Due Date:** 2026-11-17\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n6. **BETA-106**\n   - **Summary:** BETA integration deployment task 6\n   - **Assignee:** Anh\n   - **Status:** Done\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n7. **BETA-107**\n   - **Summary:** BETA integration verification task 7\n   - **Assignee:** Binh\n   - **Status:** Blocked\n   - **Due Date:** 2026-11-17\n   - **Blocker:** Awaiting API contract\n   - **Issue Type:** Bug\n   - **Priority:** P1\n\n8. **BETA-108**\n   - **Summary:** BETA integration deployment task 8\n   - **Assignee:** Chi\n   - **Status:** In Review\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P2\n\n9. **BETA-109**\n   - **Summary:** BETA integration verification task 9\n   - **Assignee:** Duy\n   - **Status:** To Do\n   - **Due Date:** 2026-12-02\n   - **Issue Type:** Story\n   - **Priority:** P3\n\n10. **BETA-110**\n    - **Summary:** BETA integration deployment task 10\n    - **Assignee:** Ha\n    - **Status:** In Progress\n    - **Due Date:** 2026-12-02\n    - **Issue Type:** Story\n    - **Priority:** P3",
+      "error": null
+    }
+  ]
+}
