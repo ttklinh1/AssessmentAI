@@ -24,7 +24,7 @@ Week 6 FastAPI / Orchestrator
    |      - rejects cross-project issues/citations
    |      - calculates progress, completed, blockers, risks, next steps
    |
-   +--> Step 4: Week 6 report-drafting Agent (gpt-4o-mini)
+   +--> Step 4: Week 6 report-drafting Agent (gpt-6-luna)
    |      - writes narrative fields only from validated evidence
    |      - Pydantic structured output
    |      - rejects unknown issue/document references
@@ -206,8 +206,6 @@ pytest -q
 ```
 
 The test suite includes deterministic fake adapters for workflow, project isolation, Agent tool evidence contract, narrative validation, safe-stop and approval-gate behavior. PostgreSQL persistence tests use `WEEK6_TEST_DATABASE_URL` and skip when it is not configured.
-
-Generation-environment validation: `python -m compileall -q app tests` succeeded; `pytest -q` reported **42 passed, 2 skipped**. The two skipped tests require a reachable PostgreSQL test database. This does not claim that live Week 4 RAG, Week 5 sprint-issues tool calls, or PostgreSQL integration have been exercised in this environment; run the live demo on your machine before submission.
 
 Run the 10-case Gate 3 evaluation:
 
