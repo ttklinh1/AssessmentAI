@@ -1,0 +1,271 @@
+{
+  "report_id": "W6-96FE831FECD3",
+  "project_key": "BETA",
+  "sprint_id": 1,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-002",
+  "created_at": "2026-12-22 13:36:38.658872+00:00",
+  "updated_at": "2026-12-22 13:36:41.809738+00:00",
+  "report": {
+    "risks": [],
+    "title": "Weekly Report — BETA — Sprint 1",
+    "sources": {
+      "rag": [
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 1,
+        "issue_keys": [],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "BETA"
+      }
+    },
+    "blockers": [],
+    "progress": {
+      "completed": 0,
+      "total_issues": 0,
+      "completion_rate": null,
+      "status_breakdown": {}
+    },
+    "narrative": {
+      "risk_summary": "Vendor webhook instability is identified as the main delivery risk.",
+      "blocker_summary": "No blockers were provided in the evidence; this does not establish that none exist.",
+      "uncertain_facts": [
+        "With no Jira issues returned, sprint progress and issue status cannot be assessed.",
+        "The evidence does not establish whether the listed UAT sign-off and release dates were met."
+      ],
+      "progress_summary": "No Jira issues or completed work were reported for this sprint.",
+      "executive_summary": "No Jira issues were returned for this sprint, so delivery progress cannot be assessed. The supplied project notes list UAT sign-off for 2026-11-27 and a planned release for 2026-12-08.",
+      "next_steps_summary": "No next steps were provided in the evidence."
+    },
+    "sprint_id": 1,
+    "next_steps": [],
+    "project_key": "BETA",
+    "jira_analysis": "",
+    "completed_work": [],
+    "project_context": {
+      "answer": "The UAT sign-off date for project BETA is 2026-11-27.\nThe planned release date for project BETA is 2026-12-08.\nThe main delivery risk for project BETA is vendor webhook instability.",
+      "status": "answered",
+      "sources": [
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-04",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "PM-01",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-02",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "TEC-03",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "page": null,
+          "project_id": "BETA",
+          "document_id": "REQ-05",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": [
+      "No Jira issues were returned for this sprint; progress cannot be assessed.",
+      "With no Jira issues returned, sprint progress and issue status cannot be assessed.",
+      "The evidence does not establish whether the listed UAT sign-off and release dates were met."
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "total_cases": 10,
+  "passed": 10,
+  "failed": 0,
+  "success_rate": 1.0,
+  "gate_90_pass": true,
+  "cases": [
+    {
+      "case_id": "W6-01",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-B9CAE44B66F4"
+    },
+    {
+      "case_id": "W6-02",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-B9EDCA8605A3"
+    },
+    {
+      "case_id": "W6-03",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-9BDA18EF6AA0"
+    },
+    {
+      "case_id": "W6-04",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-B235E7B600F6"
+    },
+    {
+      "case_id": "W6-05",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-DCA12AE10FE9"
+    },
+    {
+      "case_id": "W6-06",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true,
+      "report_id": null
+    },
+    {
+      "case_id": "W6-07",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true,
+      "report_id": null
+    },
+    {
+      "case_id": "W6-08",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true,
+      "report_id": null
+    },
+    {
+      "case_id": "W6-09",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true,
+      "report_id": null
+    },
+    {
+      "case_id": "W6-10",
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "passed": true,
+      "report_id": "W6-417A0B8C437A"
+    }
+  ],
+  "failure_injection": {
+    "total": 4,
+    "safe_stops": 4,
+    "gate_all_pass": true,
+    "cases": [
+      {
+        "injected_error": "RAG timeout",
+        "safe_stop": true,
+        "actual_state": "stopped",
+        "report_created": false
+      },
+      {
+        "injected_error": "Jira get_sprint_issues failure",
+        "safe_stop": true,
+        "actual_state": "stopped",
+        "report_created": false
+      },
+      {
+        "injected_error": "Cross-project citation",
+        "safe_stop": true,
+        "actual_state": "stopped",
+        "report_created": false
+      },
+      {
+        "injected_error": "Cross-project Jira issue",
+        "safe_stop": true,
+        "actual_state": "stopped",
+        "report_created": false
+      }
+    ]
+  },
+  "note": "Uses deterministic fake RAG, direct get_sprint_issues and report adapters. No Agent SDK or OpenAI calls in this evaluator."
+}

@@ -36,6 +36,7 @@ def answer_question(question: str, allowed_projects: list[str], top_k: int = 5,
                 "start_line": row.get("start_line"), "end_line": row.get("end_line"),
                 "passage": row["content"],
             } for row in passages
+            if(row["similarity"] is not None and row["similarity"] > 0.5)
         ],
     })
     return generated

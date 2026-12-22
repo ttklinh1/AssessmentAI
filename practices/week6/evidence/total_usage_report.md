@@ -1,0 +1,48 @@
+# Total API Usage Report — Weeks 3–6
+
+## Overall summary
+
+| Metric | Value |
+|---|---:|
+| API requests | 214 |
+| Successful requests | 211 |
+| Failed requests | 3 |
+| Success rate | 98.6% |
+| Known cost (USD) | $0.04674654 |
+| Records with unknown cost | 3 |
+| Malformed log lines | 0 |
+
+## Usage by week
+
+| Week | Requests | Success | Failed | Input tokens | Output tokens | Known cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| WEEK3 | 1 | 1 | 0 | 1658 | 0 | $0.00003316 |
+| WEEK4 | 113 | 113 | 0 | 148570 | 20824 | $0.03032993 |
+| WEEK5 | 88 | 88 | 0 | 40352 | 6991 | $0.01016100 |
+| WEEK6 | 12 | 9 | 3 | 28518 | 4865 | $0.00622245 |
+
+## Usage by service
+
+| Service | Requests | Known cost (USD) |
+|---|---:|---:|
+| embedding | 15 | $0.00004134 |
+| generation | 199 | $0.04670520 |
+
+## Usage by model
+
+| Model | Requests | Known cost (USD) |
+|---|---:|---:|
+| gpt-4o-mini | 193 | $0.04355025 |
+| gpt-6-luna | 6 | $0.00315495 |
+| text-embedding-3-small | 15 | $0.00004134 |
+
+## Notes
+
+- Week 3 embedding prompt_tokens are normalized as input_tokens.
+- Generation records use actual_cost_usd when present; estimated_cost_usd is the fallback.
+- Week 6 report-generation calls are read from WEEK6_GENERATION_USAGE_LOG_PATH (default: evidence/generation_usage.jsonl).
+- Missing token/cost values remain unknown and are not treated as zero usage.
+- Failed requests are included in request counts; unknown costs are excluded from known-cost totals.
+- Duplicate request IDs from overlapping source files are counted once.
+- This report aggregates historical usage; it does not enforce one shared real-time budget across separate applications.
+- Prompts, retrieved evidence, and API keys are not collected.
