@@ -4,11 +4,11 @@
 
 | Metric | Value |
 |---|---:|
-| API requests | 214 |
-| Successful requests | 211 |
+| API requests | 217 |
+| Successful requests | 214 |
 | Failed requests | 3 |
-| Success rate | 98.6% |
-| Known cost (USD) | $0.04674654 |
+| Success rate | 98.62% |
+| Known cost (USD) | $0.04950555 |
 | Records with unknown cost | 3 |
 | Malformed log lines | 0 |
 
@@ -17,24 +17,24 @@
 | Week | Requests | Success | Failed | Input tokens | Output tokens | Known cost (USD) |
 |---|---:|---:|---:|---:|---:|---:|
 | WEEK3 | 1 | 1 | 0 | 1658 | 0 | $0.00003316 |
-| WEEK4 | 113 | 113 | 0 | 148570 | 20824 | $0.03032993 |
+| WEEK4 | 115 | 115 | 0 | 150236 | 21400 | $0.03092114 |
 | WEEK5 | 88 | 88 | 0 | 40352 | 6991 | $0.01016100 |
-| WEEK6 | 12 | 9 | 3 | 28518 | 4865 | $0.00622245 |
+| WEEK6 | 13 | 10 | 3 | 41038 | 5348 | $0.00839025 |
 
 ## Usage by service
 
 | Service | Requests | Known cost (USD) |
 |---|---:|---:|
-| embedding | 15 | $0.00004134 |
-| generation | 199 | $0.04670520 |
+| embedding | 16 | $0.00004200 |
+| generation | 201 | $0.04946355 |
 
 ## Usage by model
 
 | Model | Requests | Known cost (USD) |
 |---|---:|---:|
-| gpt-4o-mini | 193 | $0.04355025 |
-| gpt-6-luna | 6 | $0.00315495 |
-| text-embedding-3-small | 15 | $0.00004134 |
+| gpt-4o-mini | 194 | $0.04414080 |
+| gpt-6-luna | 7 | $0.00532275 |
+| text-embedding-3-small | 16 | $0.00004200 |
 
 ## Notes
 
