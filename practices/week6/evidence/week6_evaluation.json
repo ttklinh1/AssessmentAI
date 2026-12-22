@@ -10,70 +10,100 @@
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-B9CAE44B66F4"
+      "report_id": "W6-CF6109AD5A96",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     },
     {
       "case_id": "W6-02",
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-B9EDCA8605A3"
+      "report_id": "W6-A78509CC06E7",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     },
     {
       "case_id": "W6-03",
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-9BDA18EF6AA0"
+      "report_id": "W6-1838002E2020",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     },
     {
       "case_id": "W6-04",
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-B235E7B600F6"
+      "report_id": "W6-BD831D50E1DB",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     },
     {
       "case_id": "W6-05",
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-DCA12AE10FE9"
+      "report_id": "W6-12671C977AF6",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     },
     {
       "case_id": "W6-06",
       "expected": "failed",
       "actual": "failed",
       "passed": true,
-      "report_id": null
+      "report_id": null,
+      "state": "stopped",
+      "error_type": "TimeoutError",
+      "error": "Injected RAG timeout"
     },
     {
       "case_id": "W6-07",
       "expected": "failed",
       "actual": "failed",
       "passed": true,
-      "report_id": null
+      "report_id": null,
+      "state": "stopped",
+      "error_type": "RuntimeError",
+      "error": "Injected Jira service failure"
     },
     {
       "case_id": "W6-08",
       "expected": "failed",
       "actual": "failed",
       "passed": true,
-      "report_id": null
+      "report_id": null,
+      "state": "stopped",
+      "error_type": "TimeoutError",
+      "error": "Injected Jira timeout"
     },
     {
       "case_id": "W6-09",
       "expected": "failed",
       "actual": "failed",
       "passed": true,
-      "report_id": null
+      "report_id": null,
+      "state": "stopped",
+      "error_type": "PermissionError",
+      "error": "Injected RAG unauthorized"
     },
     {
       "case_id": "W6-10",
       "expected": "awaiting_review",
       "actual": "awaiting_review",
       "passed": true,
-      "report_id": "W6-417A0B8C437A"
+      "report_id": "W6-B7FAB8DCC666",
+      "state": "awaiting_review",
+      "error_type": null,
+      "error": null
     }
   ],
   "failure_injection": {
@@ -85,27 +115,35 @@
         "injected_error": "RAG timeout",
         "safe_stop": true,
         "actual_state": "stopped",
-        "report_created": false
+        "report_created": false,
+        "error_type": "TimeoutError",
+        "error": "Injected RAG timeout"
       },
       {
         "injected_error": "Jira get_sprint_issues failure",
         "safe_stop": true,
         "actual_state": "stopped",
-        "report_created": false
+        "report_created": false,
+        "error_type": "RuntimeError",
+        "error": "Injected Jira service failure"
       },
       {
         "injected_error": "Cross-project citation",
         "safe_stop": true,
         "actual_state": "stopped",
-        "report_created": false
+        "report_created": false,
+        "error_type": "WorkflowError",
+        "error": "Cross-project RAG citation detected: BETA"
       },
       {
         "injected_error": "Cross-project Jira issue",
         "safe_stop": true,
         "actual_state": "stopped",
-        "report_created": false
+        "report_created": false,
+        "error_type": "PermissionError",
+        "error": "Jira tool returned cross-project issue details"
       }
     ]
   },
-  "note": "Uses deterministic fake RAG, direct get_sprint_issues and report adapters. No Agent SDK or OpenAI calls in this evaluator."
+  "note": "Uses deterministic fake RAG, direct get_sprint_issues and fake report generation. No Agent SDK or OpenAI API calls are made."
 }

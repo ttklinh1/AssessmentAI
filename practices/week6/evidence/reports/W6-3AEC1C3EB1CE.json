@@ -1,0 +1,930 @@
+{
+  "report_id": "W6-3AEC1C3EB1CE",
+  "project_key": "BETA",
+  "sprint_id": 12,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-001",
+  "created_at": "2026-12-22 17:12:38.500031+00:00",
+  "updated_at": "2026-12-22 17:12:38.670666+00:00",
+  "report": {
+    "risks": [
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 2",
+          "issue_key": "BETA-102",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 2",
+        "priority": "P2",
+        "issue_key": "BETA-102"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 4",
+          "issue_key": "BETA-104",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 4",
+        "priority": "P3",
+        "issue_key": "BETA-104"
+      },
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 5",
+          "issue_key": "BETA-105",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration verification task 5",
+        "priority": "P2",
+        "issue_key": "BETA-105"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 8",
+          "issue_key": "BETA-108",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 8",
+        "priority": "P2",
+        "issue_key": "BETA-108"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 9",
+          "issue_key": "BETA-109",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration verification task 9",
+        "priority": "P3",
+        "issue_key": "BETA-109"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 10",
+          "issue_key": "BETA-110",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 10",
+        "priority": "P3",
+        "issue_key": "BETA-110"
+      }
+    ],
+    "title": "Weekly Report — BETA — Sprint 12",
+    "sources": {
+      "rag": [
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 12,
+        "issue_keys": [
+          "BETA-101",
+          "BETA-102",
+          "BETA-103",
+          "BETA-104",
+          "BETA-105",
+          "BETA-106",
+          "BETA-107",
+          "BETA-108",
+          "BETA-109",
+          "BETA-110"
+        ],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "BETA"
+      }
+    },
+    "blockers": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 3",
+          "issue_key": "BETA-103",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "BETA integration verification task 3",
+        "issue_key": "BETA-103"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 7",
+          "issue_key": "BETA-107",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "BETA integration verification task 7",
+        "issue_key": "BETA-107"
+      }
+    ],
+    "progress": {
+      "completed": 2,
+      "total_issues": 10,
+      "completion_rate": 0.2,
+      "status_breakdown": {
+        "Done": 2,
+        "To Do": 2,
+        "Blocked": 2,
+        "In Review": 1,
+        "In Progress": 3
+      }
+    },
+    "narrative": {
+      "risk_summary": "Six issues are flagged overdue. The supplied project evidence also identifies vendor webhook instability as the main delivery risk.",
+      "blocker_summary": "Two verification tasks are blocked while awaiting the API contract.",
+      "uncertain_facts": [
+        "The supplied data lists UAT sign-off for 2026-11-27 and planned release for 2026-12-08, both of which have passed; it does not confirm whether either milestone occurred."
+      ],
+      "progress_summary": "Completed work includes integration verification and deployment tasks. Three issues are In Progress, two are To Do, and one is In Review.",
+      "executive_summary": "Sprint 12 has limited recorded completion, with two of ten issues marked Done. Two issues are blocked, and the report lists several overdue items.",
+      "next_steps_summary": "Follow up with the listed assignees on overdue deployment and verification work, and track resolution of the API contract dependency."
+    },
+    "sprint_id": 12,
+    "next_steps": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 2",
+          "issue_key": "BETA-102",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 2",
+        "assignee": "Binh",
+        "due_date": "2026-11-17",
+        "issue_key": "BETA-102"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 4",
+          "issue_key": "BETA-104",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 4",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "BETA-104"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 5",
+          "issue_key": "BETA-105",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration verification task 5",
+        "assignee": "Ha",
+        "due_date": "2026-11-17",
+        "issue_key": "BETA-105"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 8",
+          "issue_key": "BETA-108",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 8",
+        "assignee": "Chi",
+        "due_date": "2026-12-02",
+        "issue_key": "BETA-108"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 9",
+          "issue_key": "BETA-109",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration verification task 9",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "BETA-109"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 10",
+          "issue_key": "BETA-110",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "summary": "BETA integration deployment task 10",
+        "assignee": "Ha",
+        "due_date": "2026-12-02",
+        "issue_key": "BETA-110"
+      }
+    ],
+    "project_key": "BETA",
+    "jira_analysis": "",
+    "completed_work": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration verification task 1",
+          "issue_key": "BETA-101",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "status": "Done",
+        "summary": "BETA integration verification task 1",
+        "issue_key": "BETA-101"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "BETA integration deployment task 6",
+          "issue_key": "BETA-106",
+          "sprint_id": 12,
+          "project_id": "BETA"
+        },
+        "status": "Done",
+        "summary": "BETA integration deployment task 6",
+        "issue_key": "BETA-106"
+      }
+    ],
+    "project_context": {
+      "facts": [
+        {
+          "status": "supported",
+          "content": "The UAT sign-off date for project BETA is 2026-11-27.\nThe planned release date for project BETA is 2026-12-08.\nThe main delivery risk for project BETA is vendor webhook instability.",
+          "fact_id": "RAG-FACT",
+          "sources": [
+            {
+              "type": "rag",
+              "title": "Beta – Weekly project notes",
+              "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+              "supporting_quote": "UAT sign-off date: 2026-11-27."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Delivery plan",
+              "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+              "supporting_quote": "UAT sign-off date: 2026-11-27."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Release readiness",
+              "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-02",
+              "evidence_id": "E3",
+              "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+              "supporting_quote": "UAT sign-off date: 2026-11-27."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Data architecture",
+              "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-03",
+              "evidence_id": "E4",
+              "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+              "supporting_quote": "UAT sign-off date: 2026-11-27."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Integration requirements",
+              "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-05",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+              "supporting_quote": "UAT sign-off date: 2026-11-27."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Weekly project notes",
+              "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+              "supporting_quote": "Planned release: 2026-12-08."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Delivery plan",
+              "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+              "supporting_quote": "Planned release: 2026-12-08."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Release readiness",
+              "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-02",
+              "evidence_id": "E3",
+              "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+              "supporting_quote": "Planned release: 2026-12-08."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Data architecture",
+              "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-03",
+              "evidence_id": "E4",
+              "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+              "supporting_quote": "Planned release: 2026-12-08."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Integration requirements",
+              "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-05",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+              "supporting_quote": "Planned release: 2026-12-08."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Weekly project notes",
+              "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+              "supporting_quote": "The main delivery risk is vendor webhook instability."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Delivery plan",
+              "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+              "supporting_quote": "The main delivery risk is vendor webhook instability."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Release readiness",
+              "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-02",
+              "evidence_id": "E3",
+              "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+              "supporting_quote": "The main delivery risk is vendor webhook instability."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Data architecture",
+              "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-03",
+              "evidence_id": "E4",
+              "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+              "supporting_quote": "The main delivery risk is vendor webhook instability."
+            },
+            {
+              "type": "rag",
+              "title": "Beta – Integration requirements",
+              "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "BETA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-05",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+              "supporting_quote": "The main delivery risk is vendor webhook instability."
+            }
+          ],
+          "project_id": "BETA",
+          "source_ids": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "answer": "The UAT sign-off date for project BETA is 2026-11-27.\nThe planned release date for project BETA is 2026-12-08.\nThe main delivery risk for project BETA is vendor webhook instability.",
+      "status": "answered",
+      "sources": [
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-27."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "Planned release: 2026-12-08."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Weekly project notes",
+          "passage": "# Beta – Weekly project notes\n\nDocument ID: PM-04\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses weekly project notes for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/PM-04_beta_weekly_project_notes.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Delivery plan",
+          "passage": "# Beta – Delivery plan\n\nDocument ID: PM-01\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis pm document addresses delivery plan for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/PM-01_beta_delivery_plan.txt",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Release readiness",
+          "passage": "# Beta – Release readiness\n\nDocument ID: REQ-02\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses release readiness for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-02",
+          "evidence_id": "E3",
+          "source_path": "data/documents/REQ-02_beta_release_readiness.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Data architecture",
+          "passage": "# Beta – Data architecture\n\nDocument ID: TEC-03\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis technical document addresses data architecture for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-03",
+          "evidence_id": "E4",
+          "source_path": "data/documents/TEC-03_beta_data_architecture.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        },
+        {
+          "type": "rag",
+          "title": "Beta – Integration requirements",
+          "passage": "# Beta – Integration requirements\n\nDocument ID: REQ-05\n\nProject ID: BETA\n\nOwner: Minh Tran\n\nUAT sign-off date: 2026-11-27.\n\nPlanned release: 2026-12-08.\n\nThe main delivery risk is vendor webhook instability.\n\nApplication technology: Node.js + Azure Functions.\n\nFormal sign-off roles: Delivery Lead and Product Owner.\n\nThis requirements document addresses integration requirements for Project Beta.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "BETA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-05",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-05_beta_integration_requirements.md",
+          "supporting_quote": "The main delivery risk is vendor webhook instability."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": [],
+    "llm_review_questions": [
+      "The supplied data lists UAT sign-off for 2026-11-27 and planned release for 2026-12-08, both of which have passed; it does not confirm whether either milestone occurred."
+    ]
+  }
+}

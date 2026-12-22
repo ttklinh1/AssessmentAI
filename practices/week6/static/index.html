@@ -7,6 +7,38 @@
 .inline-error{display:flex;align-items:flex-start;gap:12px;margin:14px 0;padding:15px 17px;border:1px solid #f2b8b5;border-left:4px solid #d92d20;border-radius:10px;background:#fff5f4;color:#7a271a}
 .inline-error-icon{display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#fee4e2;color:#b42318;font-weight:800}
 .inline-error-body{min-width:0}.inline-error h3{margin:1px 0 5px;font-size:14px;color:#912018}.inline-error p{margin:0;line-height:1.5;overflow-wrap:anywhere}.inline-error small{display:block;margin-top:8px;color:#9b2c23}
+
+/* Per-issue traceability UI */
+.issue-trace-list{display:grid;gap:14px;margin-top:12px}
+.issue-trace-card{border:1px solid #e4e7ec;border-radius:12px;padding:15px;background:#fff}
+.issue-trace-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.issue-trace-key{font-weight:750;color:#101828;font-size:14px}
+.issue-trace-summary{margin-top:4px;color:#475467;line-height:1.45}
+.issue-status{display:inline-flex;white-space:nowrap;padding:4px 9px;border-radius:999px;background:#f2f4f7;color:#344054;font-size:11px;font-weight:700}
+.issue-facts{display:flex;flex-wrap:wrap;gap:18px;margin:13px 0}
+.issue-facts span{display:grid;gap:3px}
+.issue-facts small,.issue-source-meta{font-size:11px;color:#667085}
+.issue-facts b{font-size:12px;color:#344054}
+.issue-source-panel{border-top:1px solid #eaecf0;padding-top:11px;margin-top:11px}
+.issue-source-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:7px;font-size:12px}
+.source-chip{display:inline-flex;padding:4px 7px;border-radius:5px;font-size:9px;font-weight:800;letter-spacing:.05em}
+.jira-chip{background:#eff8ff;color:#175cd3}
+.rag-chip{background:#ecfdf3;color:#027a48}
+.issue-source-meta{line-height:1.6;overflow-wrap:anywhere}
+.issue-source-link{display:inline-block;margin-top:7px;color:#175cd3;font-size:12px;font-weight:650;text-decoration:none}
+.issue-source-link:hover{text-decoration:underline}
+.issue-citation{margin-top:9px;padding:11px 12px;border:1px solid #eaecf0;border-radius:9px;background:#fcfcfd}
+.issue-citation-heading{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline;font-size:12px;color:#344054}
+.issue-citation-heading span{color:#667085}
+.issue-citation blockquote{margin:9px 0;padding:8px 11px;border-left:3px solid #12b76a;background:#f6fef9;color:#344054;font-size:12px;line-height:1.55}
+.issue-source-path{margin-top:7px;color:#667085;font-size:10px;overflow-wrap:anywhere}
+.issue-passage{margin-top:8px;color:#475467;font-size:11px}
+.issue-passage summary{cursor:pointer;font-weight:650}
+.issue-passage p{white-space:pre-wrap;line-height:1.55}
+.issue-no-citation{margin-top:8px;padding:10px 11px;border-radius:8px;background:#fffaeb;color:#93370d;font-size:11px;line-height:1.5}
+.project-citation-list{margin-top:10px}
+@media(max-width:640px){.issue-trace-card{padding:12px}.issue-trace-top{flex-direction:column}.issue-facts{gap:12px}}
+
 </style>
 </head>
 <body>
@@ -22,9 +54,11 @@
 <article class="panel"><div class="panel-heading"><div><h2>Recent reports</h2><p>Latest generated reports and their approval states.</p></div><button class="text-btn" data-view="reports">View all →</button></div><div id="recentReports" class="table-wrap"><div class="empty">No reports loaded yet.</div></div></article></section>
 <section class="page" id="view-reports"><div class="page-heading"><div><div class="eyebrow">REPORT LIBRARY</div><h1>Weekly reports</h1><p>Inspect report metrics, narrative and source references.</p></div><button class="btn primary" data-view="overview">＋ New report</button></div><article class="panel"><div id="reportsError"></div><div id="allReports" class="table-wrap"><div class="empty">Loading reports…</div></div></article></section>
 <section class="page" id="view-approval"><div class="page-heading"><div><div class="eyebrow">HUMAN-IN-THE-LOOP</div><h1>PM approval</h1><p>Review reports assigned to you. Only the assigned reviewer can decide.</p></div></div><div id="approvalError"></div><div id="approvalQueue" class="approval-list"><div class="empty">Loading approval queue…</div></div></section>
-<section class="page" id="view-evidence"><div class="page-heading"><div><div class="eyebrow">TRACEABILITY</div><h1>Evidence & sources</h1><p>Inspect source references attached to generated reports.</p></div></div><div id="evidenceError"></div><article class="panel"><h2>Choose a report</h2><select id="evidenceReport" class="select"><option value="">Select a report…</option></select><div id="evidenceContent"><div class="empty">Select a report to inspect its evidence.</div></div></article></section>
+<section class="page" id="view-evidence"><div class="page-heading"><div><div class="eyebrow">TRACEABILITY</div><h1>Evidence & sources</h1><p>Inspect Jira source and explicitly linked RAG citations for each issue.</p></div></div><div id="evidenceError"></div><article class="panel"><h2>Choose a report</h2><select id="evidenceReport" class="select"><option value="">Select a report…</option></select><div id="evidenceContent"><div class="empty">Select a report to inspect its evidence.</div></div></article></section>
 </main></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="backdrop" id="reportModal" hidden><section class="modal wide" role="dialog" aria-modal="true"><button class="close" id="closeModal">×</button><div id="reportDetail"></div></section></div>
 <div class="backdrop" id="decisionModal" hidden><section class="modal" role="dialog" aria-modal="true"><button class="close" id="closeDecision">×</button><div class="eyebrow">PM DECISION</div><h2 id="decisionTitle">Review report</h2><p id="decisionDescription" class="muted"></p><div id="decisionError"></div><form id="decisionForm"><label>Reviewer ID<input id="decisionReviewer" required></label><label>Comment<textarea id="decisionComment" rows="4" placeholder="Add review notes (optional)"></textarea></label><input type="hidden" id="decisionValue"><button class="btn primary full" id="decisionSubmit">Confirm decision</button></form></section></div>
-<script src="/static/app.js" defer></script></body></html>
+<script src="/static/app.js" defer></script>
+<script src="/static/issue_sources.js" defer></script>
+</body></html>
