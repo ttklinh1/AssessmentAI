@@ -78,7 +78,6 @@ class WeeklyReportWorkflow:
                 raise WorkflowError(
                     "RAG citation is missing evidence_id or document_id"
                 )
-
         if status == "answered":
             if not citations:
                 raise WorkflowError(

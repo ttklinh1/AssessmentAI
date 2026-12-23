@@ -4,35 +4,32 @@
 
 | Metric | Value |
 |---|---:|
-| Total requests | 94 |
-| Successful requests | 92 |
-| Failed requests | 2 |
+| Total requests | 0 |
+| Successful requests | 0 |
+| Failed requests | 0 |
 | Other status requests | 0 |
-| Success rate | 97.87% |
-| Estimated cost (USD) | $0.01322850 |
-| Requests with unknown cost | 2 |
+| Success rate | 0.0% |
+| Estimated cost (USD) | $0.00000000 |
+| Requests with unknown cost | 0 |
 | Malformed log lines | 0 |
 
 ## 2. Token Usage
 
 | Token type | Total known tokens | Known records | Unknown records |
 |---|---:|---:|---:|
-| input_tokens | 54586 | 92 | 2 |
-| cached_input_tokens | 8064 | 92 | 2 |
-| output_tokens | 9409 | 92 | 2 |
-| total_tokens | 63995 | 92 | 2 |
+| input_tokens | 0 | 0 | 0 |
+| cached_input_tokens | 0 | 0 | 0 |
+| output_tokens | 0 | 0 | 0 |
+| total_tokens | 0 | 0 | 0 |
 
 ## 3. Usage by Model
 
 | Model | Requests | Success | Failed | Estimated cost (USD) |
 |---|---:|---:|---:|---:|
-| gpt-4o-mini | 94 | 92 | 2 | $0.01322850 |
 
 ## 4. Failed Request Error Types
 
-| Error type | Count |
-|---|---:|
-| ValidationError | 2 |
+No failed requests recorded.
 
 ## 5. Notes
 
