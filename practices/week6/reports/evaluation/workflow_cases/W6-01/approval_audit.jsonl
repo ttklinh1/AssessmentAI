@@ -1,0 +1,2 @@
+{"report_id": "W6-A1F80278B83F", "actor_id": "week6_workflow", "action": "create_draft", "from_state": null, "to_state": "draft", "timestamp": "2026-12-23T05:24:45.124848+00:00", "details": {}}
+{"report_id": "W6-A1F80278B83F", "actor_id": "week6_workflow", "action": "transition:awaiting_review", "from_state": "draft", "to_state": "awaiting_review", "timestamp": "2026-12-23T05:24:45.177642+00:00", "details": {}}

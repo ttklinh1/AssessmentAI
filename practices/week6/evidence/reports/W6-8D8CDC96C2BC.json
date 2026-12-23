@@ -1,0 +1,535 @@
+{
+  "report_id": "W6-8D8CDC96C2BC",
+  "project_key": "ALPHA",
+  "sprint_id": 12,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-001",
+  "created_at": "2026-12-22 09:35:19.156620+00:00",
+  "updated_at": "2026-12-22 09:35:19.267156+00:00",
+  "report": {
+    "risks": [
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 2",
+        "priority": "P2",
+        "issue_key": "ALPHA-102"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 4",
+        "priority": "P3",
+        "issue_key": "ALPHA-104"
+      },
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": "Jira",
+        "summary": "ALPHA integration verification task 5",
+        "priority": "P2",
+        "issue_key": "ALPHA-105"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 8",
+        "priority": "P2",
+        "issue_key": "ALPHA-108"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "ALPHA integration verification task 9",
+        "priority": "P3",
+        "issue_key": "ALPHA-109"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 10",
+        "priority": "P3",
+        "issue_key": "ALPHA-110"
+      }
+    ],
+    "title": "Weekly Report — ALPHA — Sprint 12",
+    "sources": {
+      "rag": [
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 12,
+        "issue_keys": [
+          "ALPHA-101",
+          "ALPHA-102",
+          "ALPHA-103",
+          "ALPHA-104",
+          "ALPHA-105",
+          "ALPHA-106",
+          "ALPHA-107",
+          "ALPHA-108",
+          "ALPHA-109",
+          "ALPHA-110"
+        ],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "ALPHA"
+      }
+    },
+    "blockers": [
+      {
+        "source": "Jira",
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "ALPHA integration verification task 3",
+        "issue_key": "ALPHA-103"
+      },
+      {
+        "source": "Jira",
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "ALPHA integration verification task 7",
+        "issue_key": "ALPHA-107"
+      }
+    ],
+    "progress": {
+      "completed": 2,
+      "total_issues": 10,
+      "completion_rate": 0.2,
+      "status_breakdown": {
+        "Done": 2,
+        "To Do": 2,
+        "Blocked": 2,
+        "In Review": 1,
+        "In Progress": 3
+      }
+    },
+    "narrative": {
+      "risk_summary": "Several risks have been identified, including overdue tasks ALPHA-102, ALPHA-104, ALPHA-105, ALPHA-108, ALPHA-109, and ALPHA-110, which could impact the project timeline.",
+      "blocker_summary": "There are 2 blocked issues: ALPHA-103 and ALPHA-107, both awaiting an API contract.",
+      "uncertain_facts": [],
+      "progress_summary": "Out of 10 total issues, 2 are completed, 3 are in progress, 2 are blocked, 2 are to do, and 1 is in review. The current completion rate stands at 20%.",
+      "executive_summary": "The project ALPHA is currently in sprint 12 with a total of 10 issues, of which 2 have been completed. The project is facing some blockers and risks that need to be addressed to ensure timely delivery.",
+      "next_steps_summary": "Next steps involve addressing the overdue tasks assigned to various team members, with due dates ranging from November 17 to December 2, 2026."
+    },
+    "sprint_id": 12,
+    "next_steps": [
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 2",
+        "assignee": "Binh",
+        "due_date": "2026-11-17",
+        "issue_key": "ALPHA-102"
+      },
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 4",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "ALPHA-104"
+      },
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration verification task 5",
+        "assignee": "Ha",
+        "due_date": "2026-11-17",
+        "issue_key": "ALPHA-105"
+      },
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 8",
+        "assignee": "Chi",
+        "due_date": "2026-12-02",
+        "issue_key": "ALPHA-108"
+      },
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration verification task 9",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "ALPHA-109"
+      },
+      {
+        "source": "Jira",
+        "summary": "ALPHA integration deployment task 10",
+        "assignee": "Ha",
+        "due_date": "2026-12-02",
+        "issue_key": "ALPHA-110"
+      }
+    ],
+    "project_key": "ALPHA",
+    "jira_analysis": "",
+    "completed_work": [
+      {
+        "source": "Jira",
+        "status": "Done",
+        "summary": "ALPHA integration verification task 1",
+        "issue_key": "ALPHA-101"
+      },
+      {
+        "source": "Jira",
+        "status": "Done",
+        "summary": "ALPHA integration deployment task 6",
+        "issue_key": "ALPHA-106"
+      }
+    ],
+    "project_context": {
+      "answer": "The main delivery risk for project ALPHA is external identity service availability.\nThe UAT sign-off date for project ALPHA is 2026-11-20.\nThe planned release date for project ALPHA is 2026-12-03.\nThe application technology for project ALPHA is FastAPI + PostgreSQL.\nThe formal sign-off roles for project ALPHA are QA lead and Product Owner.",
+      "status": "answered",
+      "sources": [
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "The main delivery risk is external identity service availability."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "UAT sign-off date: 2026-11-20."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Planned release: 2026-12-03."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Application technology: FastAPI + PostgreSQL."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "PM-03",
+          "source_path": "data/documents/PM-03_alpha_sprint_goals.txt",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-01",
+          "source_path": "data/documents/REQ-01_alpha_scope_and_acceptance.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-02",
+          "source_path": "data/documents/TEC-02_alpha_security_architecture.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "REQ-04",
+          "source_path": "data/documents/REQ-04_alpha_uat_and_sign-off.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        },
+        {
+          "page": null,
+          "project_id": "ALPHA",
+          "document_id": "TEC-05",
+          "source_path": "data/documents/TEC-05_alpha_observability_and_recovery.md",
+          "supporting_quote": "Formal sign-off roles: QA lead and Product Owner."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": []
+  }
+}

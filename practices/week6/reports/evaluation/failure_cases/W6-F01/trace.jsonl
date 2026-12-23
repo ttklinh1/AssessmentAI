@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-23T05:24:46.460062+00:00", "run_id": "GAMMA-12-20261223T052446460062Z", "step": "workflow_aborted", "status": "safe_stop", "details": {"error_type": "TimeoutError", "message": "Injected RAG timeout", "partial_report_created": false, "report_id": null}}

@@ -1,0 +1,53 @@
+{
+  "suite": "Week 6 failure and safe-stop evaluation",
+  "total_cases": 4,
+  "passed": 4,
+  "failed": 0,
+  "all_failures_stopped_safely": true,
+  "cases": [
+    {
+      "case_id": "W6-F01",
+      "failure_reason": "RAG timeout",
+      "expected": "failed",
+      "actual_state": "stopped",
+      "error_type": "TimeoutError",
+      "error": "Injected RAG timeout",
+      "report_created": false,
+      "safe_stop": true,
+      "passed": true
+    },
+    {
+      "case_id": "W6-F02",
+      "failure_reason": "Jira service failure",
+      "expected": "failed",
+      "actual_state": "stopped",
+      "error_type": "RuntimeError",
+      "error": "Injected Jira service failure",
+      "report_created": false,
+      "safe_stop": true,
+      "passed": true
+    },
+    {
+      "case_id": "W6-F03",
+      "failure_reason": "Jira timeout",
+      "expected": "failed",
+      "actual_state": "stopped",
+      "error_type": "TimeoutError",
+      "error": "Injected Jira timeout",
+      "report_created": false,
+      "safe_stop": true,
+      "passed": true
+    },
+    {
+      "case_id": "W6-F04",
+      "failure_reason": "RAG unauthorized",
+      "expected": "failed",
+      "actual_state": "stopped",
+      "error_type": "PermissionError",
+      "error": "Injected RAG unauthorized",
+      "report_created": false,
+      "safe_stop": true,
+      "passed": true
+    }
+  ]
+}

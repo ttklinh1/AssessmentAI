@@ -1,0 +1,401 @@
+{
+  "report_id": "W6-2EF3FCCE715B",
+  "project_key": "GAMMA",
+  "sprint_id": 12,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-005",
+  "created_at": "2026-12-22 14:43:54.375301+00:00",
+  "updated_at": "2026-12-22 14:43:55.155992+00:00",
+  "report": {
+    "risks": [
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 2",
+        "priority": "P2",
+        "issue_key": "GAMMA-102"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 4",
+        "priority": "P3",
+        "issue_key": "GAMMA-104"
+      },
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": "Jira",
+        "summary": "GAMMA integration verification task 5",
+        "priority": "P2",
+        "issue_key": "GAMMA-105"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 8",
+        "priority": "P2",
+        "issue_key": "GAMMA-108"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "GAMMA integration verification task 9",
+        "priority": "P3",
+        "issue_key": "GAMMA-109"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 10",
+        "priority": "P3",
+        "issue_key": "GAMMA-110"
+      }
+    ],
+    "title": "Weekly Report — GAMMA — Sprint 12",
+    "sources": {
+      "rag": [
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 12,
+        "issue_keys": [
+          "GAMMA-101",
+          "GAMMA-102",
+          "GAMMA-103",
+          "GAMMA-104",
+          "GAMMA-105",
+          "GAMMA-106",
+          "GAMMA-107",
+          "GAMMA-108",
+          "GAMMA-109",
+          "GAMMA-110"
+        ],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "GAMMA"
+      }
+    },
+    "blockers": [
+      {
+        "source": "Jira",
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "GAMMA integration verification task 3",
+        "issue_key": "GAMMA-103"
+      },
+      {
+        "source": "Jira",
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "GAMMA integration verification task 7",
+        "issue_key": "GAMMA-107"
+      }
+    ],
+    "progress": {
+      "completed": 2,
+      "total_issues": 10,
+      "completion_rate": 0.2,
+      "status_breakdown": {
+        "Done": 2,
+        "To Do": 2,
+        "Blocked": 2,
+        "In Review": 1,
+        "In Progress": 3
+      }
+    },
+    "narrative": {
+      "risk_summary": "Jira flags GAMMA-102, GAMMA-104, GAMMA-105, GAMMA-108, GAMMA-109, and GAMMA-110 as overdue. The cited project materials identify staging access delays as the main delivery risk.",
+      "blocker_summary": "GAMMA-103 and GAMMA-107 are blocked while awaiting the API contract.",
+      "uncertain_facts": [
+        "The evidence identifies staging access delays as the main delivery risk but does not provide their current status or a mitigation plan.",
+        "No status is provided for the stated UAT sign-off and planned release dates."
+      ],
+      "progress_summary": "Two issues are Done, three In Progress, two Blocked, two To Do, and one In Review. Completed work: GAMMA-101 and GAMMA-106.",
+      "executive_summary": "Sprint 12 has completed 2 of 10 issues (20%). Two issues are blocked awaiting the API contract, and six Jira-listed items are flagged overdue. The stated UAT sign-off date is 2026-12-04 and planned release date is 2026-12-16.",
+      "next_steps_summary": "Follow up on the listed overdue items: GAMMA-102 with Binh and GAMMA-105 with Ha (due 2026-11-17); GAMMA-104 and GAMMA-109 with Duy, GAMMA-108 with Chi, and GAMMA-110 with Ha (due 2026-12-02). Resolve the API-contract dependency affecting GAMMA-103 and GAMMA-107."
+    },
+    "sprint_id": 12,
+    "next_steps": [
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 2",
+        "assignee": "Binh",
+        "due_date": "2026-11-17",
+        "issue_key": "GAMMA-102"
+      },
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 4",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-104"
+      },
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration verification task 5",
+        "assignee": "Ha",
+        "due_date": "2026-11-17",
+        "issue_key": "GAMMA-105"
+      },
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 8",
+        "assignee": "Chi",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-108"
+      },
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration verification task 9",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-109"
+      },
+      {
+        "source": "Jira",
+        "summary": "GAMMA integration deployment task 10",
+        "assignee": "Ha",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-110"
+      }
+    ],
+    "project_key": "GAMMA",
+    "jira_analysis": "",
+    "completed_work": [
+      {
+        "source": "Jira",
+        "status": "Done",
+        "summary": "GAMMA integration verification task 1",
+        "issue_key": "GAMMA-101"
+      },
+      {
+        "source": "Jira",
+        "status": "Done",
+        "summary": "GAMMA integration deployment task 6",
+        "issue_key": "GAMMA-106"
+      }
+    ],
+    "project_context": {
+      "answer": "The main delivery risk for project GAMMA is staging access delays.\nThe UAT sign-off date for project GAMMA is 2026-12-04.\nThe planned release date for project GAMMA is 2026-12-16.",
+      "status": "answered",
+      "sources": [
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-04",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "TEC-01",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-05",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "PM-02",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "page": null,
+          "project_id": "GAMMA",
+          "document_id": "REQ-03",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": [
+      "The evidence identifies staging access delays as the main delivery risk but does not provide their current status or a mitigation plan.",
+      "No status is provided for the stated UAT sign-off and planned release dates."
+    ]
+  }
+}

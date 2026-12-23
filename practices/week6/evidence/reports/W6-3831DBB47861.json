@@ -1,0 +1,932 @@
+{
+  "report_id": "W6-3831DBB47861",
+  "project_key": "GAMMA",
+  "sprint_id": 12,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-001",
+  "created_at": "2026-12-23 08:22:45.974251+00:00",
+  "updated_at": "2026-12-23 08:22:46.072835+00:00",
+  "report": {
+    "risks": [
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 2",
+          "issue_key": "GAMMA-102",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 2",
+        "priority": "P2",
+        "issue_key": "GAMMA-102"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 4",
+          "issue_key": "GAMMA-104",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 4",
+        "priority": "P3",
+        "issue_key": "GAMMA-104"
+      },
+      {
+        "reason": "Overdue: due date 2026-11-17",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 5",
+          "issue_key": "GAMMA-105",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration verification task 5",
+        "priority": "P2",
+        "issue_key": "GAMMA-105"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 8",
+          "issue_key": "GAMMA-108",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 8",
+        "priority": "P2",
+        "issue_key": "GAMMA-108"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 9",
+          "issue_key": "GAMMA-109",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration verification task 9",
+        "priority": "P3",
+        "issue_key": "GAMMA-109"
+      },
+      {
+        "reason": "Overdue: due date 2026-12-02",
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 10",
+          "issue_key": "GAMMA-110",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 10",
+        "priority": "P3",
+        "issue_key": "GAMMA-110"
+      }
+    ],
+    "title": "Weekly Report — GAMMA — Sprint 12",
+    "sources": {
+      "rag": [
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 12,
+        "issue_keys": [
+          "GAMMA-101",
+          "GAMMA-102",
+          "GAMMA-103",
+          "GAMMA-104",
+          "GAMMA-105",
+          "GAMMA-106",
+          "GAMMA-107",
+          "GAMMA-108",
+          "GAMMA-109",
+          "GAMMA-110"
+        ],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "GAMMA"
+      }
+    },
+    "blockers": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 3",
+          "issue_key": "GAMMA-103",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "GAMMA integration verification task 3",
+        "issue_key": "GAMMA-103"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 7",
+          "issue_key": "GAMMA-107",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "status": "Blocked",
+        "blocker": "Awaiting API contract",
+        "summary": "GAMMA integration verification task 7",
+        "issue_key": "GAMMA-107"
+      }
+    ],
+    "progress": {
+      "completed": 2,
+      "total_issues": 10,
+      "completion_rate": 0.2,
+      "status_breakdown": {
+        "Done": 2,
+        "To Do": 2,
+        "Blocked": 2,
+        "In Review": 1,
+        "In Progress": 3
+      }
+    },
+    "narrative": {
+      "risk_summary": "Several deployment and verification tasks are overdue. Staging access delays are also identified as the main delivery risk.",
+      "blocker_summary": "Two verification tasks are blocked while awaiting the API contract.",
+      "uncertain_facts": [
+        "The evidence does not state who owns the API contract dependency or when it will be available.",
+        "The impact of staging access delays on UAT sign-off or the planned release is not specified."
+      ],
+      "progress_summary": "Integration verification and deployment work have been completed; other work remains in progress, in review, blocked, or not yet started.",
+      "executive_summary": "Some integration work is complete, but delivery remains exposed to blocked work and overdue items.",
+      "next_steps_summary": "The supplied next-step records cover overdue deployment and verification tasks assigned to Binh, Duy, Ha, and Chi; further action details are not provided."
+    },
+    "sprint_id": 12,
+    "next_steps": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 2",
+          "issue_key": "GAMMA-102",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 2",
+        "assignee": "Binh",
+        "due_date": "2026-11-17",
+        "issue_key": "GAMMA-102"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 4",
+          "issue_key": "GAMMA-104",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 4",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-104"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 5",
+          "issue_key": "GAMMA-105",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration verification task 5",
+        "assignee": "Ha",
+        "due_date": "2026-11-17",
+        "issue_key": "GAMMA-105"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 8",
+          "issue_key": "GAMMA-108",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 8",
+        "assignee": "Chi",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-108"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 9",
+          "issue_key": "GAMMA-109",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration verification task 9",
+        "assignee": "Duy",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-109"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 10",
+          "issue_key": "GAMMA-110",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "summary": "GAMMA integration deployment task 10",
+        "assignee": "Ha",
+        "due_date": "2026-12-02",
+        "issue_key": "GAMMA-110"
+      }
+    ],
+    "project_key": "GAMMA",
+    "jira_analysis": "",
+    "completed_work": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration verification task 1",
+          "issue_key": "GAMMA-101",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "status": "Done",
+        "summary": "GAMMA integration verification task 1",
+        "issue_key": "GAMMA-101"
+      },
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "GAMMA integration deployment task 6",
+          "issue_key": "GAMMA-106",
+          "sprint_id": 12,
+          "project_id": "GAMMA"
+        },
+        "status": "Done",
+        "summary": "GAMMA integration deployment task 6",
+        "issue_key": "GAMMA-106"
+      }
+    ],
+    "project_context": {
+      "facts": [
+        {
+          "status": "supported",
+          "content": "The main delivery risk for project GAMMA is staging access delays.\nThe UAT sign-off date for project GAMMA is 2026-12-04.\nThe planned release date for project GAMMA is 2026-12-16.",
+          "fact_id": "RAG-FACT",
+          "sources": [
+            {
+              "type": "rag",
+              "title": "Gamma – CI and staging",
+              "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+              "supporting_quote": "The main delivery risk is staging access delays."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – API design",
+              "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/TEC-01_gamma_api_design.md",
+              "supporting_quote": "The main delivery risk is staging access delays."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Approval workflow",
+              "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-05",
+              "evidence_id": "E3",
+              "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+              "supporting_quote": "The main delivery risk is staging access delays."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Risk register",
+              "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-02",
+              "evidence_id": "E4",
+              "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+              "supporting_quote": "The main delivery risk is staging access delays."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Non-functional expectations",
+              "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-03",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+              "supporting_quote": "The main delivery risk is staging access delays."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – CI and staging",
+              "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+              "supporting_quote": "UAT sign-off date: 2026-12-04."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – API design",
+              "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/TEC-01_gamma_api_design.md",
+              "supporting_quote": "UAT sign-off date: 2026-12-04."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Approval workflow",
+              "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-05",
+              "evidence_id": "E3",
+              "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+              "supporting_quote": "UAT sign-off date: 2026-12-04."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Risk register",
+              "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-02",
+              "evidence_id": "E4",
+              "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+              "supporting_quote": "UAT sign-off date: 2026-12-04."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Non-functional expectations",
+              "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-03",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+              "supporting_quote": "UAT sign-off date: 2026-12-04."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – CI and staging",
+              "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-04",
+              "evidence_id": "E1",
+              "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+              "supporting_quote": "Planned release: 2026-12-16."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – API design",
+              "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "TEC-01",
+              "evidence_id": "E2",
+              "source_path": "data/documents/TEC-01_gamma_api_design.md",
+              "supporting_quote": "Planned release: 2026-12-16."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Approval workflow",
+              "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-05",
+              "evidence_id": "E3",
+              "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+              "supporting_quote": "Planned release: 2026-12-16."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Risk register",
+              "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "PM-02",
+              "evidence_id": "E4",
+              "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+              "supporting_quote": "Planned release: 2026-12-16."
+            },
+            {
+              "type": "rag",
+              "title": "Gamma – Non-functional expectations",
+              "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+              "end_line": 21,
+              "project_id": "GAMMA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "REQ-03",
+              "evidence_id": "E5",
+              "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+              "supporting_quote": "Planned release: 2026-12-16."
+            }
+          ],
+          "project_id": "GAMMA",
+          "source_ids": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "answer": "The main delivery risk for project GAMMA is staging access delays.\nThe UAT sign-off date for project GAMMA is 2026-12-04.\nThe planned release date for project GAMMA is 2026-12-16.",
+      "status": "answered",
+      "sources": [
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "The main delivery risk is staging access delays."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "UAT sign-off date: 2026-12-04."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – CI and staging",
+          "passage": "# Gamma – CI and staging\n\nDocument ID: TEC-04\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses ci and staging for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-04",
+          "evidence_id": "E1",
+          "source_path": "data/documents/TEC-04_gamma_ci_and_staging.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – API design",
+          "passage": "# Gamma – API design\n\nDocument ID: TEC-01\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis technical document addresses api design for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "TEC-01",
+          "evidence_id": "E2",
+          "source_path": "data/documents/TEC-01_gamma_api_design.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Approval workflow",
+          "passage": "# Gamma – Approval workflow\n\nDocument ID: PM-05\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses approval workflow for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-05",
+          "evidence_id": "E3",
+          "source_path": "data/documents/PM-05_gamma_approval_workflow.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Risk register",
+          "passage": "# Gamma – Risk register\n\nDocument ID: PM-02\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis pm document addresses risk register for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "PM-02",
+          "evidence_id": "E4",
+          "source_path": "data/documents/PM-02_gamma_risk_register.txt",
+          "supporting_quote": "Planned release: 2026-12-16."
+        },
+        {
+          "type": "rag",
+          "title": "Gamma – Non-functional expectations",
+          "passage": "# Gamma – Non-functional expectations\n\nDocument ID: REQ-03\n\nProject ID: GAMMA\n\nOwner: Hoa Le\n\nUAT sign-off date: 2026-12-04.\n\nPlanned release: 2026-12-16.\n\nThe main delivery risk is staging access delays.\n\nApplication technology: Python + AWS ECS.\n\nFormal sign-off roles: QA lead and Delivery Manager.\n\nThis requirements document addresses non-functional expectations for Project Gamma.\n\nAll dates are synthetic and refer only to this training fixture. Do not use real customer data.",
+          "end_line": 21,
+          "project_id": "GAMMA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "REQ-03",
+          "evidence_id": "E5",
+          "source_path": "data/documents/REQ-03_gamma_non-functional_expectations.md",
+          "supporting_quote": "Planned release: 2026-12-16."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": [],
+    "llm_review_questions": [
+      "The evidence does not state who owns the API contract dependency or when it will be available.",
+      "The impact of staging access delays on UAT sign-off or the planned release is not specified."
+    ]
+  }
+}

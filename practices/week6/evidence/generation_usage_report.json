@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "total_requests": 0,
+    "successful_requests": 0,
+    "failed_requests": 0,
+    "other_status_requests": 0,
+    "success_rate": 0.0,
+    "estimated_cost_usd": 0,
+    "cost_records_with_usage": 0,
+    "cost_records_unknown": 0,
+    "malformed_lines": 0
+  },
+  "token_usage": {
+    "input_tokens": {
+      "total": 0,
+      "known_records": 0,
+      "unknown_records": 0
+    },
+    "cached_input_tokens": {
+      "total": 0,
+      "known_records": 0,
+      "unknown_records": 0
+    },
+    "output_tokens": {
+      "total": 0,
+      "known_records": 0,
+      "unknown_records": 0
+    },
+    "total_tokens": {
+      "total": 0,
+      "known_records": 0,
+      "unknown_records": 0
+    }
+  },
+  "by_model": {},
+  "errors": {}
+}

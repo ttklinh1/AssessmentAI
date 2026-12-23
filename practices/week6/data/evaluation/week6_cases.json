@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "W6-01",
+    "project": "ALPHA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "success",
+    "expected": "awaiting_review"
+  },
+  {
+    "case_id": "W6-02",
+    "project": "BETA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "success",
+    "expected": "awaiting_review"
+  },
+  {
+    "case_id": "W6-03",
+    "project": "GAMMA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "success",
+    "expected": "awaiting_review"
+  },
+  {
+    "case_id": "W6-04",
+    "project": "ALPHA",
+    "sprint_id": 12,
+    "rag": "insufficient_evidence",
+    "jira": "success",
+    "expected": "awaiting_review"
+  },
+  {
+    "case_id": "W6-05",
+    "project": "BETA",
+    "sprint_id": 12,
+    "rag": "conflict",
+    "jira": "success",
+    "expected": "awaiting_review"
+  },
+  {
+    "case_id": "W6-06",
+    "project": "GAMMA",
+    "sprint_id": 12,
+    "rag": "timeout",
+    "jira": "success",
+    "expected": "failed"
+  },
+  {
+    "case_id": "W6-07",
+    "project": "ALPHA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "failed",
+    "expected": "failed"
+  },
+  {
+    "case_id": "W6-08",
+    "project": "BETA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "timeout",
+    "expected": "failed"
+  },
+  {
+    "case_id": "W6-09",
+    "project": "GAMMA",
+    "sprint_id": 12,
+    "rag": "unauthorized",
+    "jira": "success",
+    "expected": "failed"
+  },
+  {
+    "case_id": "W6-10",
+    "project": "ALPHA",
+    "sprint_id": 12,
+    "rag": "answered",
+    "jira": "empty",
+    "expected": "awaiting_review"
+  }
+]

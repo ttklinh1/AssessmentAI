@@ -1,0 +1,395 @@
+{
+  "suite": "Week 6 successful workflow evaluation",
+  "total_cases": 10,
+  "passed": 10,
+  "failed": 0,
+  "success_rate": 1.0,
+  "required_success_rate": 0.9,
+  "gate_90_pass": true,
+  "cases": [
+    {
+      "case_id": "W6-01",
+      "project": "ALPHA",
+      "sprint_id": 12,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-A1F80278B83F",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "ALPHA-622",
+          "ALPHA-623",
+          "ALPHA-624"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "ALPHA-DOC-001",
+          "ALPHA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-02",
+      "project": "BETA",
+      "sprint_id": 12,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-EBA5C3F52455",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "BETA-548",
+          "BETA-549",
+          "BETA-550"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "BETA-DOC-001",
+          "BETA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-03",
+      "project": "GAMMA",
+      "sprint_id": 12,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-F41AEECF42CC",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "GAMMA-619",
+          "GAMMA-620",
+          "GAMMA-621"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "GAMMA-DOC-001",
+          "GAMMA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-04",
+      "project": "ALPHA",
+      "sprint_id": 13,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-96DCEAB24D92",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "ALPHA-624",
+          "ALPHA-625",
+          "ALPHA-626"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "ALPHA-DOC-001",
+          "ALPHA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-05",
+      "project": "BETA",
+      "sprint_id": 13,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-C7CED4643A32",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "BETA-550",
+          "BETA-551",
+          "BETA-552"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "BETA-DOC-001",
+          "BETA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-06",
+      "project": "GAMMA",
+      "sprint_id": 13,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-4847E4775329",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "GAMMA-621",
+          "GAMMA-622",
+          "GAMMA-623"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "GAMMA-DOC-001",
+          "GAMMA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-07",
+      "project": "ALPHA",
+      "sprint_id": 14,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-44D2FF0FEFED",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "ALPHA-626",
+          "ALPHA-627",
+          "ALPHA-628"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "ALPHA-DOC-001",
+          "ALPHA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-08",
+      "project": "BETA",
+      "sprint_id": 14,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-468A80F275DB",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "BETA-552",
+          "BETA-553",
+          "BETA-554"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "BETA-DOC-001",
+          "BETA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-09",
+      "project": "GAMMA",
+      "sprint_id": 14,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-ADB4EED45A4D",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "issues_returned": true,
+          "completed_work_present": true,
+          "blockers_present": true,
+          "next_steps_present": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 3,
+        "issue_keys": [
+          "GAMMA-623",
+          "GAMMA-624",
+          "GAMMA-625"
+        ],
+        "citation_count": 2,
+        "document_ids": [
+          "GAMMA-DOC-001",
+          "GAMMA-DOC-002"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case_id": "W6-10",
+      "project": "ALPHA",
+      "sprint_id": 15,
+      "expected": "awaiting_review",
+      "actual": "awaiting_review",
+      "report_id": "W6-FE7FA79A39CC",
+      "state_passed": true,
+      "report_validation": {
+        "valid": true,
+        "checks": {
+          "project_matches": true,
+          "sprint_matches": true,
+          "jira_project_matches": true,
+          "jira_sprint_matches": true,
+          "direct_jira_tool_used": true,
+          "rag_sources_are_list": true,
+          "rag_citations_valid": true,
+          "empty_sprint_handled": true,
+          "empty_sprint_uncertainty_recorded": true,
+          "jira_item_sources_valid": true,
+          "narrative_present": true
+        },
+        "issue_count": 0,
+        "issue_keys": [],
+        "citation_count": 2,
+        "document_ids": [
+          "ALPHA-DOC-001",
+          "ALPHA-DOC-002"
+        ]
+      },
+      "passed": true
+    }
+  ]
+}

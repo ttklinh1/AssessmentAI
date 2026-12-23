@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-23T05:24:46.504688+00:00", "run_id": "BETA-12-20261223T052446504688Z", "step": "week4_rag_retrieval_and_answer", "status": "success", "details": {"rag_status": "answered", "citation_count": 2}}
+{"timestamp": "2026-12-23T05:24:46.506692+00:00", "run_id": "BETA-12-20261223T052446504688Z", "step": "workflow_aborted", "status": "safe_stop", "details": {"error_type": "TimeoutError", "message": "Injected Jira timeout", "partial_report_created": false, "report_id": null}}
