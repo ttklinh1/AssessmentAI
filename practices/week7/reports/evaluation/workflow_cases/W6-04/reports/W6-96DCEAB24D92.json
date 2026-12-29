@@ -1,0 +1,204 @@
+{
+  "report_id": "W6-96DCEAB24D92",
+  "project_key": "ALPHA",
+  "sprint_id": 13,
+  "state": "awaiting_review",
+  "reviewer_id": "pm-evaluator",
+  "created_at": "2026-12-23 05:24:45.509226+00:00",
+  "updated_at": "2026-12-23 05:24:45.587301+00:00",
+  "report": {
+    "risks": [],
+    "title": "Weekly Report — ALPHA — Sprint 13",
+    "sources": {
+      "rag": [
+        {
+          "type": "rag",
+          "title": "Project Scope and Acceptance Criteria",
+          "passage": "Project documentation. The project scope and acceptance criteria must be reviewed before delivery. This is synthetic evaluation evidence.",
+          "end_line": 8,
+          "project_id": "ALPHA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "ALPHA-DOC-001",
+          "evidence_id": "ALPHA-13-B-E001",
+          "source_path": "data/documents/project_scope.md",
+          "supporting_quote": "The project scope and acceptance criteria must be reviewed before delivery."
+        },
+        {
+          "type": "rag",
+          "title": "Project Dependencies and Risks",
+          "passage": "Risk documentation. External dependencies must be tracked and reviewed during the sprint. This is synthetic evaluation evidence.",
+          "end_line": 18,
+          "project_id": "ALPHA",
+          "start_line": 10,
+          "chunk_index": 1,
+          "document_id": "ALPHA-DOC-002",
+          "evidence_id": "ALPHA-13-B-E002",
+          "source_path": "data/documents/project_risks.md",
+          "supporting_quote": "External dependencies must be tracked and reviewed during the sprint."
+        }
+      ],
+      "jira": {
+        "system": "Week 5 Mock Jira API",
+        "sprint_id": 13,
+        "issue_keys": [
+          "ALPHA-624",
+          "ALPHA-625",
+          "ALPHA-626"
+        ],
+        "tools_used": [
+          "get_sprint_issues"
+        ],
+        "project_key": "ALPHA"
+      }
+    },
+    "blockers": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "Resolve external API dependency",
+          "issue_key": "ALPHA-625",
+          "sprint_id": 13,
+          "project_id": "ALPHA"
+        },
+        "status": "Blocked",
+        "blocker": "Waiting for external API contract",
+        "summary": "Resolve external API dependency",
+        "issue_key": "ALPHA-625"
+      }
+    ],
+    "progress": {
+      "completed": 1,
+      "total_issues": 3,
+      "completion_rate": 0.3333,
+      "status_breakdown": {
+        "Done": 1,
+        "Blocked": 1,
+        "In Progress": 1
+      }
+    },
+    "narrative": {
+      "risk_summary": "0 risk item(s) were identified.",
+      "blocker_summary": "1 blocker(s) require review.",
+      "uncertain_facts": [],
+      "progress_summary": "1 completed work item(s) were identified from Jira.",
+      "executive_summary": "Weekly report for ALPHA, sprint 13. 1 of 3 issues are completed.",
+      "next_steps_summary": "1 next-step item(s) were identified from active Jira issues."
+    },
+    "sprint_id": 13,
+    "next_steps": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "Implement regression test automation",
+          "issue_key": "ALPHA-626",
+          "sprint_id": 13,
+          "project_id": "ALPHA"
+        },
+        "summary": "Implement regression test automation",
+        "assignee": "Dev2",
+        "due_date": "2026-12-27",
+        "issue_key": "ALPHA-626"
+      }
+    ],
+    "project_key": "ALPHA",
+    "jira_analysis": "",
+    "completed_work": [
+      {
+        "source": {
+          "url": null,
+          "type": "jira",
+          "system": "Week 5 Mock Jira API",
+          "summary": "Complete integration testing",
+          "issue_key": "ALPHA-624",
+          "sprint_id": 13,
+          "project_id": "ALPHA"
+        },
+        "status": "Done",
+        "summary": "Complete integration testing",
+        "issue_key": "ALPHA-624"
+      }
+    ],
+    "project_context": {
+      "facts": [
+        {
+          "status": "supported",
+          "content": "Synthetic project context for ALPHA. The project scope and acceptance criteria must be reviewed before delivery. External dependencies must be tracked.",
+          "fact_id": "RAG-FACT",
+          "sources": [
+            {
+              "type": "rag",
+              "title": "Project Scope and Acceptance Criteria",
+              "passage": "Project documentation. The project scope and acceptance criteria must be reviewed before delivery. This is synthetic evaluation evidence.",
+              "end_line": 8,
+              "project_id": "ALPHA",
+              "start_line": 1,
+              "chunk_index": 0,
+              "document_id": "ALPHA-DOC-001",
+              "evidence_id": "ALPHA-13-B-E001",
+              "source_path": "data/documents/project_scope.md",
+              "supporting_quote": "The project scope and acceptance criteria must be reviewed before delivery."
+            },
+            {
+              "type": "rag",
+              "title": "Project Dependencies and Risks",
+              "passage": "Risk documentation. External dependencies must be tracked and reviewed during the sprint. This is synthetic evaluation evidence.",
+              "end_line": 18,
+              "project_id": "ALPHA",
+              "start_line": 10,
+              "chunk_index": 1,
+              "document_id": "ALPHA-DOC-002",
+              "evidence_id": "ALPHA-13-B-E002",
+              "source_path": "data/documents/project_risks.md",
+              "supporting_quote": "External dependencies must be tracked and reviewed during the sprint."
+            }
+          ],
+          "project_id": "ALPHA",
+          "source_ids": [
+            "ALPHA-13-B-E001",
+            "ALPHA-13-B-E002"
+          ]
+        }
+      ],
+      "answer": "Synthetic project context for ALPHA. The project scope and acceptance criteria must be reviewed before delivery. External dependencies must be tracked.",
+      "status": "answered",
+      "sources": [
+        {
+          "type": "rag",
+          "title": "Project Scope and Acceptance Criteria",
+          "passage": "Project documentation. The project scope and acceptance criteria must be reviewed before delivery. This is synthetic evaluation evidence.",
+          "end_line": 8,
+          "project_id": "ALPHA",
+          "start_line": 1,
+          "chunk_index": 0,
+          "document_id": "ALPHA-DOC-001",
+          "evidence_id": "ALPHA-13-B-E001",
+          "source_path": "data/documents/project_scope.md",
+          "supporting_quote": "The project scope and acceptance criteria must be reviewed before delivery."
+        },
+        {
+          "type": "rag",
+          "title": "Project Dependencies and Risks",
+          "passage": "Risk documentation. External dependencies must be tracked and reviewed during the sprint. This is synthetic evaluation evidence.",
+          "end_line": 18,
+          "project_id": "ALPHA",
+          "start_line": 10,
+          "chunk_index": 1,
+          "document_id": "ALPHA-DOC-002",
+          "evidence_id": "ALPHA-13-B-E002",
+          "source_path": "data/documents/project_risks.md",
+          "supporting_quote": "External dependencies must be tracked and reviewed during the sprint."
+        }
+      ]
+    },
+    "review_required": true,
+    "uncertain_facts": [
+      "At least one issue has no due date; its delivery date is unknown."
+    ],
+    "llm_review_questions": []
+  }
+}

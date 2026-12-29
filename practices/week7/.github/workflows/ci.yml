@@ -1,0 +1,86 @@
+name: AssessmentAI Week 7 CI
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  quality-and-safety:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_DB: aibootcamp_test
+          POSTGRES_USER: training
+          POSTGRES_PASSWORD: training
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U training -d aibootcamp_test"
+          --health-interval 5s --health-timeout 3s --health-retries 20
+    env:
+      WEEK6_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
+      WEEK6_TEST_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
+      WEEK6_AUTH_SECRET: ci-only-secret-that-is-at-least-32-bytes-long
+      WEEK7_PROJECT_REVIEWERS_JSON: '{"ALPHA":"pm-alpha","BETA":"pm-beta"}'
+      JIRA_API_URL: http://127.0.0.1:8000
+      RAG_API_URL: http://127.0.0.1:8001
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+      - name: Lint security and integration surface
+        run: ruff check app/auth.py app/permissions.py app/security.py app/retry.py app/observability.py app/audit.py app/week6_api.py tests/security scripts
+      - name: Full Week 6 functional and integration suite
+        run: pytest -q tests --ignore=tests/security
+      - name: Ten-case Week 7 security evaluation
+        run: python scripts/run_eval.py
+      - name: Dependency vulnerability scan
+        run: pip-audit -r requirements.txt
+      - name: Build container
+        run: docker build -t assessmentai-week7:${{ github.sha }} .
+
+  publish-and-deploy-staging:
+    needs: quality-and-safety
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: ghcr.io/${{ github.repository_owner }}/assessmentai-week7:${{ github.sha }}
+      - name: Deploy immutable image to staging
+        uses: appleboy/ssh-action@v1.2.0
+        env:
+          IMAGE: ghcr.io/${{ github.repository_owner }}/assessmentai-week7:${{ github.sha }}
+          GHCR_USER: ${{ secrets.GHCR_USER }}
+          GHCR_TOKEN: ${{ secrets.GHCR_TOKEN }}
+          APP_DIR: ${{ secrets.STAGING_APP_DIR }}
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USER }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          envs: IMAGE,GHCR_USER,GHCR_TOKEN,APP_DIR
+          script: |
+            set -eu
+            test -n "$APP_DIR"
+            echo "$GHCR_TOKEN" | docker login ghcr.io -u "$GHCR_USER" --password-stdin
+            cd "$APP_DIR"
+            export ASSESSMENTAI_IMAGE="$IMAGE"
+            docker compose pull api
+            docker compose up -d --no-build
+            docker compose ps
