@@ -1,9 +1,12 @@
 # AssessmentAI — Integrated Week 6 + Week 7
 
-This package keeps the actual Week 6 implementation (RAG → Jira sprint evidence → Python validation → narrative generation → PostgreSQL report + PM approval) and adds the Week 7 security boundary, observability, CI and staging deployment.
+This package includes the supplied Week 4 RAG service, Week 5 Mock Jira service, actual Week 6 implementation (RAG → Jira sprint evidence → Python validation → narrative generation → PostgreSQL report + PM approval) and adds the Week 7 security boundary, observability, CI and staging deployment.
 
 ## What is integrated
 
+- Added Week 4 RAG API, its 15-document project-scoped knowledge base, pgvector schema and idempotent first-run ingestion.
+- Added Week 5 read-only Mock Jira API and its supplied synthetic Jira dataset.
+- Week 4, Week 5, Week 6/7 API and PostgreSQL now run in one private Compose network. Only the Week 6/7 API is published on host port 8002.
 - Preserved Week 6 `WeeklyReportWorkflow`, `ApprovalStore`, report generation, evidence validation, usage tracking, evaluation datasets, and browser dashboard.
 - Public Week 6 API now requires signed HMAC-SHA256 Bearer tokens. Project access is checked on the server; reviewer identity is configured server-side and cannot be supplied by the caller.
 - Report read/list/audit/send/update endpoints enforce project ACL. Only the mapped PM can approve/reject.
@@ -12,9 +15,11 @@ This package keeps the actual Week 6 implementation (RAG → Jira sprint evidenc
 - Redacted request latency and audit/usage hooks are included. Week 6 token/cost ledgers remain intact.
 - CI runs Week 6 functional tests, Week 7 ten-case security tests, dependency audit and Docker build; main-branch workflow can publish and deploy staging.
 
-## Important service-boundary limitation
+## Service-boundary and security notes
 
-The Week 6 RAG and Jira clients still send `X-Allowed-Project` to the separate Week 4/5 services because those upstream source repositories are not included in `week6.zip`. This header is no longer accepted as public authentication by the integrated Week 6 API; the Week 6 API validates the Bearer token and project ACL first, then scopes its internal downstream calls. Keep Week 4/5 services private and inaccessible from the public network. To remove the legacy header end-to-end, Week 4 and Week 5 services must also be updated to verify a service credential or propagated signed identity. Do not expose those services publicly as-is.
+Week 4 and Week 5 retain their supplied `X-Allowed-Project` training authorization header. Compose does not publish either upstream service to the host; they are reachable only on the private Compose network, and the public entry point remains the Week 7 API with Bearer-token authentication and project ACL. Do not add public ports for `rag` or `jira`. Before any production/public deployment, replace the training header checks with authenticated service-to-service credentials or propagated signed identity.
+
+Week 4 uses OpenAI embeddings and generation. The first Compose startup runs an idempotent ingestion job: it indexes the supplied 15 documents only when `document_chunks` is empty. This makes billable embedding calls, so set a valid `OPENAI_API_KEY` and review the Week 4 usage budget before first startup. Later restarts reuse the existing pgvector index unless the database volume is deleted.
 
 The current `/send` and `/update` handlers remain Week 6 demo handlers (they return a simulated result after approval); no real outbound delivery integration is configured. Jira access in the supplied Week 6 implementation is read-only.
 
@@ -43,11 +48,12 @@ docker compose config
 docker compose build
 docker compose up -d
 docker compose ps
+docker compose logs -f week4-ingest rag jira api
 ```
 
-API: `http://localhost:8002`; health: `http://localhost:8002/health`; dashboard: `http://localhost:8002/`.
+API: `http://localhost:8002`; Week 4 RAG and Week 5 Jira are internal-only (not published to the host); health: `http://localhost:8002/health`; dashboard: `http://localhost:8002/`.
 
-The Compose API can reach host-run Week 4/5 services using `host.docker.internal` defaults. If they are also containerized, put them on the same private Docker network and set `RAG_API_URL` / `JIRA_API_URL` to their service names. The API requires OpenAI credentials for live narrative generation. The DB volume persists; `docker compose down -v` deletes it.
+Compose builds and starts all services: `db` (pgvector), `week4-ingest` (one-time index setup), `rag` (Week 4), `jira` (Week 5), and `api` (Week 6 workflow + Week 7 security). The API requires `OPENAI_API_KEY` for RAG and report narrative generation. The DB and Week 4 usage evidence volumes persist; `docker compose down -v` deletes the database and evidence volumes.
 
 ## Create a short-lived local token
 
@@ -95,7 +101,7 @@ Configure a GitHub `staging` environment and repository/environment secrets:
 - `STAGING_HOST`, `STAGING_USER`, `STAGING_SSH_KEY`, `STAGING_APP_DIR`
 - `GHCR_USER`, `GHCR_TOKEN`
 
-The staging host needs Docker Engine and Compose. Put a production `.env` in `STAGING_APP_DIR` with `POSTGRES_PASSWORD`, `WEEK6_AUTH_SECRET`, `WEEK7_PROJECT_REVIEWERS_JSON`, OpenAI key and private Week 4/5 service URLs. Configure TLS/authenticated reverse proxy and firewall before public exposure. CI deploys the immutable commit-SHA image on pushes to `main`; it does not provision a host, DNS or TLS.
+The staging host needs Docker Engine and Compose. Put a production `.env` in `STAGING_APP_DIR` with `POSTGRES_PASSWORD`, `WEEK6_AUTH_SECRET`, `WEEK7_PROJECT_REVIEWERS_JSON`, and `OPENAI_API_KEY`. Week 4 and Week 5 are Compose services on the private network; do not publish their ports. Configure TLS/authenticated reverse proxy and firewall before public exposure. CI deploys the immutable commit-SHA image on pushes to `main`; it does not provision a host, DNS or TLS.
 
 ## Submission evidence
 

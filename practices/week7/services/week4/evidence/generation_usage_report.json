@@ -1,0 +1,15 @@
+{
+  "total_generation_cost_usd": 0.02259765,
+  "max_generation_budget_usd": 1.0,
+  "remaining_generation_budget_usd": 0.97740235,
+  "successful_requests": 85.0,
+  "failed_requests": 0.0,
+  "requests_with_unknown_cost": 0.0,
+  "model": "gpt-4o-mini",
+  "input_price_per_1m_tokens_usd": 0.15,
+  "cached_input_price_per_1m_tokens_usd": 0.075,
+  "output_price_per_1m_tokens_usd": 0.6,
+  "warning_threshold_usd": 1.0,
+  "warning_reached": false,
+  "events": 85
+}

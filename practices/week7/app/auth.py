@@ -6,14 +6,19 @@ import json
 import os
 import time
 from dataclasses import dataclass
+import os
+from pathlib import Path
+from dotenv import load_dotenv
 
+# Load .env from the week7 project root
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(PROJECT_ROOT / ".env")
 from fastapi import Depends, HTTPException
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 bearer = HTTPBearer(auto_error=False)
 ISSUER = os.getenv("WEEK7_TOKEN_ISSUER", "assessmentai")
 AUDIENCE = os.getenv("WEEK7_TOKEN_AUDIENCE", "assessmentai-api")
-
 
 @dataclass(frozen=True)
 class AuthenticatedUser:
@@ -23,9 +28,9 @@ class AuthenticatedUser:
 
 
 def _secret() -> bytes:
-    value = os.getenv("WEEK6_AUTH_SECRET", "")
+    value = os.getenv("WEEK7_AUTH_SECRET")
     if len(value.encode()) < 32:
-        raise RuntimeError("WEEK6_AUTH_SECRET must contain at least 32 bytes")
+        raise RuntimeError("WEEK7_AUTH_SECRET must contain at least 32 bytes")
     return value.encode()
 
 
