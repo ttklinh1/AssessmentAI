@@ -41,7 +41,7 @@ def get_database_url():
     """
     Use a dedicated test database URL when available.
 
-    WEEK6_TEST_DATABASE_URL is preferred so evaluation does not
+    WEEK7_TEST_DATABASE_URL is preferred so evaluation does not
     accidentally write test records into a production database.
     """
 

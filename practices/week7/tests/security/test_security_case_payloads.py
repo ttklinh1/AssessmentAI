@@ -7,11 +7,11 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.auth import create_access_token
-from app.retry import RetryExhausted, bounded_retry
 from app.security import build_narrative_messages, claim_has_source, redact
+from app.retry import bounded_retry, RetryExhausted
 from app.week6_api import app, get_store, get_workflow
 
-os.environ.setdefault("WEEK6_AUTH_SECRET", "unit-test-secret-that-is-at-least-32-bytes")
+os.environ.setdefault("WEEK7_AUTH_SECRET", "unit-test-secret-that-is-at-least-32-bytes")
 os.environ.setdefault("WEEK7_PROJECT_REVIEWERS_JSON", '{"ALPHA":"pm-alpha"}')
 
 

@@ -1,114 +1,499 @@
-# AssessmentAI — Integrated Week 6 + Week 7
+# AssessmentAI — Week 7
 
-This package includes the supplied Week 4 RAG service, Week 5 Mock Jira service, actual Week 6 implementation (RAG → Jira sprint evidence → Python validation → narrative generation → PostgreSQL report + PM approval) and adds the Week 7 security boundary, observability, CI and staging deployment.
+**AI-Powered Assessment Platform | Docker | CI/CD | Security Evaluation**
 
-## What is integrated
+## 1. Project Overview
 
-- Added Week 4 RAG API, its 15-document project-scoped knowledge base, pgvector schema and idempotent first-run ingestion.
-- Added Week 5 read-only Mock Jira API and its supplied synthetic Jira dataset.
-- Week 4, Week 5, Week 6/7 API and PostgreSQL now run in one private Compose network. Only the Week 6/7 API is published on host port 8002.
-- Preserved Week 6 `WeeklyReportWorkflow`, `ApprovalStore`, report generation, evidence validation, usage tracking, evaluation datasets, and browser dashboard.
-- Public Week 6 API now requires signed HMAC-SHA256 Bearer tokens. Project access is checked on the server; reviewer identity is configured server-side and cannot be supplied by the caller.
-- Report read/list/audit/send/update endpoints enforce project ACL. Only the mapped PM can approve/reject.
-- Strict Pydantic request schemas reject unknown fields and invalid `top_k`/project keys.
-- Jira HTTP client has bounded transient retry. Existing Week 6 approval gate remains the side-effect boundary.
-- Redacted request latency and audit/usage hooks are included. Week 6 token/cost ledgers remain intact.
-- CI runs Week 6 functional tests, Week 7 ten-case security tests, dependency audit and Docker build; main-branch workflow can publish and deploy staging.
+AssessmentAI is an AI-powered assessment application designed to support assessment workflows, report generation, and retrieval-augmented generation (RAG).
 
-## Service-boundary and security notes
+Week 7 focuses on preparing the application for reproducible staging deployment, automated quality checks, and security evaluation.
 
-Week 4 and Week 5 retain their supplied `X-Allowed-Project` training authorization header. Compose does not publish either upstream service to the host; they are reachable only on the private Compose network, and the public entry point remains the Week 7 API with Bearer-token authentication and project ACL. Do not add public ports for `rag` or `jira`. Before any production/public deployment, replace the training header checks with authenticated service-to-service credentials or propagated signed identity.
+### Main objectives
 
-Week 4 uses OpenAI embeddings and generation. The first Compose startup runs an idempotent ingestion job: it indexes the supplied 15 documents only when `document_chunks` is empty. This makes billable embedding calls, so set a valid `OPENAI_API_KEY` and review the Week 4 usage budget before first startup. Later restarts reuse the existing pgvector index unless the database volume is deleted.
+- Run the application using Docker Compose.
+- Separate application and RAG services.
+- Configure environment variables and secrets securely.
+- Run automated security evaluations.
+- Validate code quality through GitHub Actions.
+- Enable developers to reproduce the deployment environment.
 
-The current `/send` and `/update` handlers remain Week 6 demo handlers (they return a simulated result after approval); no real outbound delivery integration is configured. Jira access in the supplied Week 6 implementation is read-only.
+## 2. Architecture
 
-## Local setup (PowerShell)
+The application uses a Docker-based architecture.
 
-```powershell
-py -3.11 -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-Copy-Item .env.example .env
+```text
+                 Developer / User
+                        |
+                        v
+                  Web Interface
+                        |
+                        v
+                  API Service
+                        |
+               +--------+--------+
+               |                 |
+               v                 v
+          PostgreSQL         RAG Service
+                                  |
+                                  v
+                           OpenAI API
 ```
 
-Generate secrets and edit `.env`:
+Main components:
+
+| Component | Responsibility |
+|---|---|
+| API | Application endpoints and business logic |
+| RAG | Retrieval-augmented generation |
+| PostgreSQL | Persistent application data |
+| Docker Compose | Container orchestration |
+| GitHub Actions | Automated CI checks |
+| Security Evaluation | Automated security testing |
+
+The exact service configuration is defined in `docker-compose.yml`.
+
+## 3. Prerequisites
+
+Install the following software before deployment:
+
+- Git
+- Docker Desktop
+- Docker Compose v2
+- Python 3.11 or the version specified by the project configuration
+- A GitHub account with repository access
+
+For Windows users:
+
+1. Install Docker Desktop.
+2. Enable the WSL 2 backend if required.
+3. Start Docker Desktop.
+4. Verify Docker is running.
+
+Verify installation:
+
+```powershell
+git --version
+docker --version
+docker compose version
+python --version
+```
+
+## 4. Clone the Repository
+
+Clone the project:
+
+```powershell
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+```
+
+Navigate to the Week 7 project:
+
+```powershell
+cd AssessmentAI/practices/week7
+```
+
+Check the repository:
+
+```powershell
+git status
+```
+
+## 5. Environment Configuration
+### Generate Secrets and Create a Demo Token
+
+Before starting the application, generate a secure secret and add it to your local `.env` file.
+
+**1. Generate a secret**
+
+Run this command in PowerShell:
 
 ```powershell
 python -c "import secrets; print(secrets.token_urlsafe(48))"
 ```
 
-Set `WEEK6_AUTH_SECRET` to the generated value, a strong `POSTGRES_PASSWORD`, and `WEEK7_PROJECT_REVIEWERS_JSON` mapping project keys to the exact PM `sub` identity. Example: `{"ALPHA":"pm-alpha"}`.
+Copy the generated value.
 
-## Run with Docker Compose
+**2. Update `.env`**
 
-```powershell
-docker compose config
-docker compose build
-docker compose up -d
-docker compose ps
-docker compose logs -f week4-ingest rag jira api
+Open your `.env` file and set the appropriate secret variable to the generated value. For example:
+
+```env
+SECRET_KEY=paste-your-generated-secret-here
 ```
 
-API: `http://localhost:8002`; Week 4 RAG and Week 5 Jira are internal-only (not published to the host); health: `http://localhost:8002/health`; dashboard: `http://localhost:8002/`.
+If the project uses a different variable name, use the name expected by its authentication configuration.
 
-Compose builds and starts all services: `db` (pgvector), `week4-ingest` (one-time index setup), `rag` (Week 4), `jira` (Week 5), and `api` (Week 6 workflow + Week 7 security). The API requires `OPENAI_API_KEY` for RAG and report narrative generation. The DB and Week 4 usage evidence volumes persist; `docker compose down -v` deletes the database and evidence volumes.
+**3. Create a demo token**
 
-## Create a short-lived local token
-
-Configure `.env` first, then:
+From the `practices/week7` directory, run:
 
 ```powershell
-$env:DEMO_USER_ID="pm-alpha"
-$env:DEMO_ROLE="pm"
-$env:DEMO_PROJECTS="ALPHA"
 python scripts/create_demo_token.py
 ```
 
-Paste the resulting token into the dashboard's Bearer token field. Tokens are held in browser `sessionStorage` for the current session. The script is for local development only; production should use a managed identity provider and token issuance service. Do not commit generated tokens.
+Follow the script's output or prompts to obtain the demo token.
 
-## API examples
+**4. Use the token**
 
-```bash
-curl -H "Authorization: Bearer $TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{"project_key":"ALPHA","sprint_id":12,"top_k":5}' \
-  http://localhost:8002/workflows/weekly-report
+For protected API requests, include the token in the HTTP Authorization header:
+
+```text
+Authorization: Bearer YOUR_DEMO_TOKEN
 ```
 
-Review request (caller identity comes from the verified token, not JSON):
+**Security notes:**
+- Never commit `.env` or share generated secrets.
+- Keep real production secrets separate from demo credentials.
+- Do not use demo tokens for production authentication.
 
-```json
-{"decision":"approved","comment":"Reviewed evidence and citations."}
-```
+The application may require API credentials, database configuration, and security settings.
 
-## Tests and CI
+Check the environment template:
 
 ```powershell
-$env:WEEK6_TEST_DATABASE_URL="postgresql://training:training@127.0.0.1:5432/aibootcamp_test"
-pytest -q
-python scripts/run_eval.py
-python -m app.evaluate_week6
+Get-ChildItem -Force
 ```
 
-The ten supplied cases are in `data/evaluation/security_cases.json`; each has a corresponding executable payload test in `tests/security/test_security_case_payloads.py`. CI provisions PostgreSQL and runs Week 6 tests plus these security cases. The Week 6 test suite still includes deterministic fakes; the PostgreSQL state-transition integration test uses the CI test database.
+If `.env.example` exists:
 
-## GitHub staging configuration
+```powershell
+Copy-Item .env.example .env
+```
 
-Configure a GitHub `staging` environment and repository/environment secrets:
+Otherwise, obtain the required variable names from `docker-compose.yml` and the application configuration before creating `.env`.
 
-- `STAGING_HOST`, `STAGING_USER`, `STAGING_SSH_KEY`, `STAGING_APP_DIR`
-- `GHCR_USER`, `GHCR_TOKEN`
+Configure the required values using credentials supplied securely by the project administrator.
 
-The staging host needs Docker Engine and Compose. Put a production `.env` in `STAGING_APP_DIR` with `POSTGRES_PASSWORD`, `WEEK6_AUTH_SECRET`, `WEEK7_PROJECT_REVIEWERS_JSON`, and `OPENAI_API_KEY`. Week 4 and Week 5 are Compose services on the private network; do not publish their ports. Configure TLS/authenticated reverse proxy and firewall before public exposure. CI deploys the immutable commit-SHA image on pushes to `main`; it does not provision a host, DNS or TLS.
+Typical configuration categories include:
 
-## Submission evidence
+- Database connection
+- OpenAI API credentials
+- Application secret key
+- Authentication configuration
+- Service URLs
 
-- Staging URL: fill after real deployment.
-- Pipeline URL: fill after GitHub Actions runs.
-- Sanitized traces: `evidence/` JSONL exports; inspect/redact before sharing.
-- Security report: `docs/SECURITY_REPORT.md`.
-- Security cases: 10/10 automated tests required.
+**Security requirements:**
 
-No staging URL or green remote pipeline can be claimed until the repository is pushed and the GitHub environment/server secrets are configured.
+- Never commit `.env`.
+- Never publish API keys.
+- Never share production credentials in GitHub issues.
+- Use separate credentials for development and staging.
+- Rotate credentials immediately if exposed.
+
+Verify Git ignores secret files:
+
+```powershell
+git check-ignore .env
+```
+
+Do not proceed with deployment until required environment variables are configured.
+
+## 6. Deploy Using Docker Compose
+
+Make sure Docker Desktop is running.
+
+Navigate to:
+
+```powershell
+cd AssessmentAI/practices/week7
+```
+
+Validate Docker Compose configuration:
+
+```powershell
+docker compose config
+```
+
+List configured services:
+
+```powershell
+docker compose config --services
+```
+
+Build the application:
+
+```powershell
+docker compose build
+```
+
+Start all services:
+
+```powershell
+docker compose up -d
+```
+
+Check running containers:
+
+```powershell
+docker compose ps
+```
+
+View application logs:
+
+```powershell
+docker compose logs --tail=100
+```
+
+View individual service logs:
+
+```powershell
+docker compose logs --tail=100 api
+docker compose logs --tail=100 rag
+```
+
+## 7. Verify Deployment
+
+Check the application health endpoint.
+
+For the API, use the published port configured in `docker-compose.yml`.
+
+Example:
+
+```powershell
+Invoke-RestMethod http://localhost:8002/health
+```
+
+Check the API documentation:
+
+```text
+http://localhost:8002/docs
+```
+
+Check the RAG service health from within its container:
+
+```powershell
+docker compose exec rag python -c "import urllib.request; print(urllib.request.urlopen('http://localhost:8001/health').read().decode())"
+```
+
+Expected results:
+
+- Containers are running.
+- API responds successfully.
+- RAG service responds successfully.
+- Database connectivity works.
+- No unexpected application errors appear in logs.
+
+Adjust the example API port if your Compose configuration publishes a different port.
+
+## 8. Run Security Evaluation
+
+The project includes an automated security evaluation script.
+
+Run:
+
+```powershell
+python scripts/run_eval.py
+```
+
+The evaluation should complete successfully before changes are considered ready for staging.
+
+Check code quality:
+
+```powershell
+ruff check .
+```
+
+Check Git changes:
+
+```powershell
+git diff --check
+git status
+```
+
+Review the results before committing.
+
+## 9. CI/CD — GitHub Actions
+
+The repository includes a GitHub Actions workflow for automated quality and security checks.
+
+Workflow location:
+
+```text
+.github/workflows/ci.yml
+```
+
+The intended development workflow is:
+
+1. Developer changes code.
+2. Developer runs local tests.
+3. Developer commits changes.
+4. Developer pushes to GitHub.
+5. GitHub Actions executes the configured checks.
+6. Developer reviews the workflow results.
+
+Check workflow status:
+
+GitHub Repository → Actions → Latest Workflow Run.
+
+A successful workflow should display a green check mark.
+
+Do not merge or deploy changes when required CI checks fail.
+
+## 10. Staging Deployment
+
+Staging is used to validate application changes before production deployment.
+
+For the local Docker Desktop deployment:
+
+```powershell
+docker compose build
+docker compose up -d
+docker compose ps
+```
+
+Verify application health:
+
+```powershell
+Invoke-RestMethod http://localhost:8002/health
+```
+
+If a Cloudflare Tunnel is configured, use its current public URL to access the application remotely.
+
+Important:
+
+- Keep Docker Desktop running.
+- Keep the tunnel process running.
+- Do not expose database ports unnecessarily.
+- Do not expose internal service credentials.
+- Verify authorization and security behavior after deployment.
+
+A Cloudflare Quick Tunnel URL may change when the tunnel is restarted.
+
+## 11. Updating the Application
+
+When a developer makes changes:
+
+```powershell
+git checkout week7
+git pull origin week7
+```
+
+After making code changes:
+
+```powershell
+python scripts/run_eval.py
+ruff check .
+git diff --check
+```
+
+Commit and push:
+
+```powershell
+git add .
+git commit -m "Describe your changes"
+git push origin week7
+```
+
+After the required CI checks pass, rebuild the staging deployment:
+
+```powershell
+docker compose build
+docker compose up -d
+```
+
+Verify:
+
+```powershell
+docker compose ps
+docker compose logs --tail=100
+```
+
+Then test the staging application.
+
+## 12. Troubleshooting
+
+### Docker containers are not running
+
+```powershell
+docker compose ps -a
+docker compose logs --tail=150
+```
+
+Check that Docker Desktop is running.
+
+### API returns HTTP 500
+
+```powershell
+docker compose logs --tail=200 api
+```
+
+Check database connectivity, environment variables, and application configuration.
+
+### RAG service is unavailable
+
+```powershell
+docker compose logs --tail=200 rag
+```
+
+Check API credentials, service connectivity, and RAG configuration.
+
+### Database connection errors
+
+Verify:
+
+- Database container status.
+- Database hostname.
+- Database port.
+- Database credentials.
+- Environment variable configuration.
+
+Within Docker Compose, services should normally communicate using their Compose service names rather than assuming host machine networking.
+
+### Rebuild after code changes
+
+```powershell
+docker compose down
+docker compose build --no-cache
+docker compose up -d
+```
+
+Use `docker compose down` carefully. Do not add `-v` unless you intentionally want to delete associated volumes and persistent data.
+
+## 13. Security Guidelines
+
+All developers must follow these requirements:
+
+1. Keep authentication and authorization checks on the backend.
+2. Never trust frontend visibility as an authorization mechanism.
+3. Validate user input on the server.
+4. Protect sensitive environment variables.
+5. Do not expose database credentials.
+6. Run security evaluations before deployment.
+7. Review changes before merging.
+8. Keep dependencies updated.
+9. Preserve security tests when modifying application behavior.
+
+Removing a frontend action must never remove its corresponding backend security protection.
+
+## 14. Useful Commands
+
+| Task | Command |
+|---|---|
+| Start services | `docker compose up -d` |
+| Stop services | `docker compose stop` |
+| Build images | `docker compose build` |
+| Check containers | `docker compose ps` |
+| View logs | `docker compose logs -f` |
+| Restart services | `docker compose restart` |
+| Run evaluation | `python scripts/run_eval.py` |
+| Check lint | `ruff check .` |
+| Check Git | `git status` |
+
+## 15. Project Contribution
+
+New developers should:
+
+1. Clone the repository.
+2. Configure their local environment.
+3. Run the application using Docker Compose.
+4. Run security evaluations.
+5. Create a separate branch for new features.
+6. Submit changes through a pull request.
+7. Wait for CI checks to pass.
+8. Verify changes in staging.
+
+---
+
+**AssessmentAI — Week 7**
+
+*Reproducible deployment. Automated security evaluation. Reliable staging workflow.*
