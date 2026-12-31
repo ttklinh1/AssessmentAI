@@ -1,0 +1,11 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E9", "F", "I", "BLE"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/auth.py" = ["E402"]
+"scripts/generate_total_usage_report.py" = ["E402"]
+"scripts/generate_usage_report.py" = ["E402"]

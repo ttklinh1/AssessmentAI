@@ -2,7 +2,9 @@
 import json
 import os
 import re
+
 from fastapi import HTTPException
+
 from app.auth import AuthenticatedUser
 
 PROJECT_RE = re.compile(r"^[A-Z][A-Z0-9_]{0,19}$")

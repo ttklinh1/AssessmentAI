@@ -1,4 +1,5 @@
 import json
+
 from app.observability import Observability
 from app.security import redact
 

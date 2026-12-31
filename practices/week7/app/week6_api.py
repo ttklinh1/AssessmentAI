@@ -6,12 +6,14 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-from app.approval_gate import send_report, update_report, ApprovalRequiredError
+from app.approval_gate import ApprovalRequiredError, send_report, update_report
 from app.approval_store import ApprovalStore
 from app.auth import AuthenticatedUser, get_current_user
 from app.observability import Observability
 from app.permissions import (
-    normalize_project, require_assigned_reviewer, require_project_access,
+    normalize_project,
+    require_assigned_reviewer,
+    require_project_access,
     reviewer_mapping,
 )
 from app.security import redact

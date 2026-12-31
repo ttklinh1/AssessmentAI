@@ -1,4 +1,5 @@
 import os
+
 from app.auth import create_access_token
 
 if __name__ == "__main__":

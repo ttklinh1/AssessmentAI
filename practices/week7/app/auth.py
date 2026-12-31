@@ -1,13 +1,14 @@
 """Phase 1: HMAC-SHA256 bearer authentication."""
 import base64
+import binascii
 import hashlib
 import hmac
 import json
 import os
 import time
 from dataclasses import dataclass
-import os
 from pathlib import Path
+
 from dotenv import load_dotenv
 
 # Load .env from the week7 project root
@@ -76,7 +77,7 @@ def verify_access_token(token: str) -> AuthenticatedUser:
         raise ValueError("Invalid token")
     try:
         payload = json.loads(_dec(parts[1]))
-    except Exception:
+    except (ValueError, UnicodeDecodeError, binascii.Error):
         raise ValueError("Invalid token") from None
     now = int(time.time())
     if not isinstance(payload, dict):

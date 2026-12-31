@@ -1,6 +1,6 @@
 
-from pathlib import Path
 import sys
+from pathlib import Path
 
 # Add Week 5 project root to Python import path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]

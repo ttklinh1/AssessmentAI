@@ -1,5 +1,6 @@
 import pytest
-from app.retry import bounded_retry, RetryExhausted
+
+from app.retry import RetryExhausted, bounded_retry
 
 
 def test_retry_then_success():

@@ -3,8 +3,9 @@ import json
 import logging
 import time
 import uuid
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
+
 from app.security import redact
 
 logger = logging.getLogger("assessmentai")
@@ -16,7 +17,7 @@ class Observability:
 
     def emit(self, event: str, **fields) -> None:
         row = {
-            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "timestamp": datetime.now(UTC).isoformat(),
             "event_id": str(uuid.uuid4()),
             "event": event,
             **redact(fields),

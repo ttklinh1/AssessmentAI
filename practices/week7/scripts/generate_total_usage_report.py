@@ -9,7 +9,6 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from app.total_usage import generate_total_usage_report
 
-
 if __name__ == "__main__":
     report = generate_total_usage_report()
     summary = report["summary"]
