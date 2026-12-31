@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+evidence/*.jsonl
+
+logs/*.jsonl
+
+actions-runner/

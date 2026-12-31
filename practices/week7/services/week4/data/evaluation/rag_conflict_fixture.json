@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic unit-test fixture for conflict handling; not part of the supplied 30-case rag_gold.json.",
+  "question": "What is the approved release date?",
+  "evidence": [
+    {"project_id": "ALPHA", "document_id": "DOC-A", "content": "Approved release date: 2026-12-03."},
+    {"project_id": "ALPHA", "document_id": "DOC-B", "content": "Approved release date: 2026-12-10."}
+  ],
+  "expected_status": "conflict",
+  "expected_citations": ["DOC-A", "DOC-B"]
+}

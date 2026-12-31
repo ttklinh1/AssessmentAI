@@ -1,0 +1,83 @@
+﻿services:
+  db:
+    image: pgvector/pgvector:pg15
+    environment:
+      POSTGRES_DB: aibootcamp
+      POSTGRES_USER: training
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - assessmentai_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U training -d aibootcamp"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  week4-ingest:
+    build: ./services/week4
+    image: assessmentai-week4:local
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://training:${POSTGRES_PASSWORD}@w3-pgvector:5432/aibootcamp
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?Set OPENAI_API_KEY in .env}
+    command: ["python", "scripts/ingest_if_empty.py"]
+    volumes:
+      - week4_evidence:/app/evidence
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  rag:
+    build: ./services/week4
+    image: assessmentai-week4:local
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://training:${POSTGRES_PASSWORD}@w3-pgvector:5432/aibootcamp
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?Set OPENAI_API_KEY in .env}
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8001"]
+    volumes:
+      - week4_evidence:/app/evidence
+    expose: ["8001"]
+  
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+
+  jira:
+    build: ./services/week5
+    image: assessmentai-week5:local
+    expose: ["8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json')"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+
+  api:
+    build: .
+    image: ${ASSESSMENTAI_IMAGE:-assessmentai-week7:local}
+    env_file: .env
+    environment:
+      WEEK7_DATABASE_URL: postgresql://training:${POSTGRES_PASSWORD}@w3-pgvector:5432/aibootcamp
+      JIRA_API_URL: http://jira:8000
+      RAG_API_URL: http://rag:8001
+    ports: ["8002:8002"]
+    depends_on:
+      db:
+        condition: service_healthy
+      rag:
+        condition: service_healthy
+      jira:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  assessmentai_pgdata:
+  week4_evidence:

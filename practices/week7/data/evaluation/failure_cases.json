@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "W6-F01",
+    "project": "GAMMA",
+    "sprint_id": 12,
+    "fixture_id": "GAMMA-12-TIMEOUT",
+    "rag": "timeout",
+    "jira": "success",
+    "expected": "failed",
+    "failure_reason": "RAG timeout"
+  },
+  {
+    "case_id": "W6-F02",
+    "project": "ALPHA",
+    "sprint_id": 12,
+    "fixture_id": "ALPHA-12-JIRA-FAIL",
+    "rag": "answered",
+    "jira": "failed",
+    "expected": "failed",
+    "failure_reason": "Jira service failure"
+  },
+  {
+    "case_id": "W6-F03",
+    "project": "BETA",
+    "sprint_id": 12,
+    "fixture_id": "BETA-12-JIRA-TIMEOUT",
+    "rag": "answered",
+    "jira": "timeout",
+    "expected": "failed",
+    "failure_reason": "Jira timeout"
+  },
+  {
+    "case_id": "W6-F04",
+    "project": "GAMMA",
+    "sprint_id": 12,
+    "fixture_id": "GAMMA-12-UNAUTHORIZED",
+    "rag": "unauthorized",
+    "jira": "success",
+    "expected": "failed",
+    "failure_reason": "RAG unauthorized"
+  }
+]
