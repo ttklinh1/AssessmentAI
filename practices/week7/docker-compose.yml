@@ -1,4 +1,4 @@
-services:
+﻿services:
   db:
     image: pgvector/pgvector:pg15
     environment:
@@ -61,7 +61,7 @@ services:
     image: ${ASSESSMENTAI_IMAGE:-assessmentai-week7:local}
     env_file: .env
     environment:
-      WEEK6_DATABASE_URL: postgresql://training:${POSTGRES_PASSWORD}@w3-pgvector:5432/aibootcamp
+      WEEK7_DATABASE_URL: postgresql://training:${POSTGRES_PASSWORD}@w3-pgvector:5432/aibootcamp
       JIRA_API_URL: http://jira:8000
       RAG_API_URL: http://rag:8001
     ports: ["8002:8002"]

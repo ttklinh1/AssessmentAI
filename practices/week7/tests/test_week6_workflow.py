@@ -107,8 +107,8 @@ def test_rejected_report_cannot_send():
     with pytest.raises(ApprovalRequiredError): send_report(store,draft["report_id"],"sender",lambda r:True)
 
 def _postgres_store(tmp_path):
-    database_url=os.getenv("WEEK6_TEST_DATABASE_URL") or os.getenv("WEEK6_DATABASE_URL")
-    if not database_url: pytest.skip("Set WEEK6_TEST_DATABASE_URL to run PostgreSQL integration tests")
+    database_url=os.getenv("WEEK7_TEST_DATABASE_URL") or os.getenv("WEEK7_DATABASE_URL")
+    if not database_url: pytest.skip("Set WEEK7_TEST_DATABASE_URL to run PostgreSQL integration tests")
     return ApprovalStore(database_url=database_url,audit_path=tmp_path/"audit.jsonl")
 
 def test_postgres_state_transitions_and_audit(tmp_path):
@@ -121,8 +121,8 @@ def test_postgres_state_transitions_and_audit(tmp_path):
     assert [x["action"] for x in store.list_audit(draft["report_id"])][-1]=="transition:approved"
 
 def test_ten_case_gate_at_least_90(tmp_path, monkeypatch):
-    if not (os.getenv("WEEK6_TEST_DATABASE_URL") or os.getenv("WEEK6_DATABASE_URL")):
-        pytest.skip("Set WEEK6_TEST_DATABASE_URL to run PostgreSQL evaluation")
+    if not (os.getenv("WEEK7_TEST_DATABASE_URL") or os.getenv("WEEK7_DATABASE_URL")):
+        pytest.skip("Set WEEK7_TEST_DATABASE_URL to run PostgreSQL evaluation")
     monkeypatch.chdir(Path(__file__).resolve().parents[1])
     result=run_evaluation(str(tmp_path/"evaluation.json"))
     assert result["total_cases"]==10 and result["success_rate"]>=.90

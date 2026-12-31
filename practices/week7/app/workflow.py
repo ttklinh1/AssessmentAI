@@ -16,7 +16,7 @@ from app.weekly_report import (
 )
 from app.approval_store import ApprovalStore
 from app.security import redact
-from app.week6_config import WEEK6_TRACE_PATH, WEEK6_REPORT_DIR
+from app.week6_config import WEEK7_TRACE_PATH, WEEK7_REPORT_DIR
 
 
 class WorkflowError(RuntimeError):
@@ -30,8 +30,8 @@ class WeeklyReportWorkflow:
         jira_client=None,
         store=None,
         report_generator=None,
-        trace_path=WEEK6_TRACE_PATH,
-        report_dir=WEEK6_REPORT_DIR,
+        trace_path=WEEK7_TRACE_PATH,
+        report_dir=WEEK7_REPORT_DIR,
     ):
         self.rag = rag_client or RAGClient()
         self.jira = jira_client or MockJiraClient()

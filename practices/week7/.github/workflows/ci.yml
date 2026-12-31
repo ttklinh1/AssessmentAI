@@ -21,9 +21,9 @@ jobs:
           --health-cmd "pg_isready -U training -d aibootcamp_test"
           --health-interval 5s --health-timeout 3s --health-retries 20
     env:
-      WEEK6_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
-      WEEK6_TEST_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
-      WEEK6_AUTH_SECRET: ci-only-secret-that-is-at-least-32-bytes-long
+      WEEK7_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
+      WEEK7_TEST_DATABASE_URL: postgresql://training:training@localhost:5432/aibootcamp_test
+      WEEK7_AUTH_SECRET: ci-only-secret-that-is-at-least-32-bytes-long
       WEEK7_PROJECT_REVIEWERS_JSON: '{"ALPHA":"pm-alpha","BETA":"pm-beta"}'
       JIRA_API_URL: http://127.0.0.1:8000
       RAG_API_URL: http://127.0.0.1:8001

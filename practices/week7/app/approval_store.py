@@ -4,7 +4,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-from app.week6_config import WEEK6_DATABASE_URL, WEEK6_AUDIT_PATH
+from app.week6_config import WEEK7_DATABASE_URL, WEEK7_AUDIT_PATH
 from app.security import redact
 
 VALID_STATES = {'draft', 'awaiting_review', 'approved', 'rejected'}
@@ -49,11 +49,11 @@ def now_utc():
 
 
 class ApprovalStore:
-    def __init__(self, database_url=None, audit_path=WEEK6_AUDIT_PATH, initialize=True):
-        self.database_url = database_url or WEEK6_DATABASE_URL
+    def __init__(self, database_url=None, audit_path=WEEK7_AUDIT_PATH, initialize=True):
+        self.database_url = database_url or WEEK7_DATABASE_URL
         if not self.database_url:
             raise RuntimeError(
-                'WEEK6_DATABASE_URL is required. Configure PostgreSQL in the .env file.'
+                'WEEK7_DATABASE_URL is required. Configure PostgreSQL in the .env file.'
             )
         self.audit_path = Path(audit_path) if audit_path else None
         if self.audit_path:

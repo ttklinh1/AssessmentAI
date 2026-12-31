@@ -46,14 +46,14 @@ def get_database_url():
     """
 
     database_url = (
-        os.getenv("WEEK6_TEST_DATABASE_URL")
-        or os.getenv("WEEK6_DATABASE_URL")
+        os.getenv("WEEK7_TEST_DATABASE_URL")
+        or os.getenv("WEEK7_DATABASE_URL")
     )
 
     if not database_url:
         raise RuntimeError(
             "Missing database configuration. Set "
-            "WEEK6_TEST_DATABASE_URL or WEEK6_DATABASE_URL."
+            "WEEK7_TEST_DATABASE_URL or WEEK7_DATABASE_URL."
         )
 
     return database_url

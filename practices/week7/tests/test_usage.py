@@ -12,7 +12,7 @@ def test_success_usage_and_cached_cost(tmp_path):
         )
     )
     row = tracker.record_success(response)
-    expected = (800 * .15 + 200 * .075 + 500 * .60) / 1_000_000
+    expected = (800 * .10 + 200 * .01 + 500 * .50) / 1_000_000
     assert abs(row["estimated_cost_usd"] - expected) < 1e-12
     assert row["request_id"] == "resp_abc"
     assert row["cached_input_tokens"] == 200
